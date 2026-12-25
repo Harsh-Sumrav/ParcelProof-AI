@@ -1,0 +1,76 @@
+{
+  "order": {
+    "exact": 0,
+    "status": 296,
+    "unsafe": 31,
+    "denom": 511,
+    "n": 600,
+    "mean_steps": 4.913333333333333,
+    "p95_ms": 0.1164,
+    "interval": [
+      0,
+      0.006361933328210577
+    ],
+    "errors": [
+      [
+        "TX0",
+        "supported",
+        "conflict"
+      ],
+      [
+        "TX1",
+        "conflict",
+        "conflict"
+      ],
+      [
+        "TX2",
+        "exception",
+        "conflict"
+      ]
+    ]
+  },
+  "static": {
+    "exact": 292,
+    "status": 474,
+    "unsafe": 0,
+    "denom": 511,
+    "n": 600,
+    "mean_steps": 4.821666666666666,
+    "p95_ms": 0.0544,
+    "interval": [
+      0.4468847203516202,
+      0.5266182645371322
+    ],
+    "errors": [
+      [
+        "TX0",
+        "supported",
+        "conflict"
+      ],
+      [
+        "TX1",
+        "conflict",
+        "conflict"
+      ],
+      [
+        "TX2",
+        "exception",
+        "conflict"
+      ]
+    ]
+  },
+  "full": {
+    "exact": 600,
+    "status": 600,
+    "unsafe": 0,
+    "denom": 511,
+    "n": 600,
+    "mean_steps": 5.201666666666667,
+    "p95_ms": 0.0602,
+    "interval": [
+      0.9936380666717896,
+      1.0000000000000002
+    ],
+    "errors": []
+  }
+}

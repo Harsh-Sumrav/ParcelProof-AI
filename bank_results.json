@@ -1,0 +1,90 @@
+{
+  "original": 10003,
+  "train": 9996,
+  "test": 3080,
+  "classes": 77,
+  "centroid": {
+    "accuracy": 0.8487,
+    "macro_f1": 0.8468,
+    "top3": 0.95,
+    "most_confused": [
+      [
+        15,
+        "supported_cards_and_currencies",
+        "fiat_currency_support"
+      ],
+      [
+        12,
+        "beneficiary_not_allowed",
+        "failed_transfer"
+      ],
+      [
+        9,
+        "topping_up_by_card",
+        "transfer_into_account"
+      ],
+      [
+        9,
+        "pending_transfer",
+        "transfer_timing"
+      ],
+      [
+        8,
+        "declined_transfer",
+        "declined_card_payment"
+      ]
+    ]
+  },
+  "mlp": {
+    "accuracy": 0.9188,
+    "macro_f1": 0.9186,
+    "top3": 0.9821,
+    "most_confused": [
+      [
+        5,
+        "pending_transfer",
+        "transfer_not_received_by_recipient"
+      ],
+      [
+        4,
+        "why_verify_identity",
+        "verify_my_identity"
+      ],
+      [
+        4,
+        "failed_transfer",
+        "declined_transfer"
+      ],
+      [
+        4,
+        "declined_transfer",
+        "declined_card_payment"
+      ],
+      [
+        4,
+        "card_payment_not_recognised",
+        "compromised_card"
+      ]
+    ]
+  },
+  "loss": [
+    2.73983,
+    0.80518,
+    0.52005,
+    0.41683,
+    0.36152,
+    0.32608,
+    0.29744,
+    0.27144,
+    0.2456,
+    0.23195,
+    0.22377,
+    0.20255,
+    0.19478,
+    0.18345,
+    0.1746,
+    0.1609,
+    0.15422,
+    0.14894
+  ]
+}

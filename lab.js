@@ -15,7 +15,7 @@ page.innerHTML=`<div class="cap">Evidence retrieval / BL-41</div><h1>Which docum
 <p class="note">Qwen selected the intended citation in ${(data.ground||[]).filter(r=>r.exact).length} of ${(data.ground||[]).length} trials after MiniLM retrieval. The dense ranking alone performed better on this sample.</p>
 <label class="cap" for="question">Recorded query</label><select style="width:100%" id="question">${ret.results.map((r,i)=>'<option value="'+i+'">'+escapeText(r.q)+'</option>').join('')}</select>
 <div id="rankings"></div></section>
-<section class="panel"><h2>Search a private file</h2><p>Use the loopback server for a new PDF, Markdown or text file. Text is processed locally and is never sent to Gemini. Use synthetic documents only. Maximum 5 MB. A PDF needs a text layer.</p>
+<section class="panel"><h2>Search a private file</h2><p>Use the loopback server for a new PDF, Markdown or text file. Text is processed locally and is never sent to Gemini. Use synthetic documents only. Maximum 5 MB. Scans require the optional local OCR extension.</p>
 ${location.host==='127.0.0.1:8765'?'<input id="docFile" type="file" accept=".pdf,.txt,.md"><input id="queryDoc" placeholder="Ask about this file" maxlength="500"><button id="runDoc" class="primary">Search locally</button><div id="answers"></div>':'<div class="note">Open Start-Documents.cmd in the project folder, then visit http://127.0.0.1:8765/ and select Document lab.</div>'}</section>`
 function rank(){
  let r=ret.results[Number($('question').value)]
@@ -32,7 +32,7 @@ if($('runDoc'))$('runDoc').onclick=async()=>{
  try{
  let res=await fetch('/search',{method:'POST',body:f,headers:{'X-Query':encodeURIComponent(q),'X-Extension':f.name.slice(f.name.lastIndexOf('.')).toLowerCase()}})
  if(!res.ok)throw Error()
- $('answers').innerHTML=Object.entries(await res.json()).map(([k,rows])=>'<h3>'+names[k]+'</h3>'+rows.map(([id,s])=>'<div class="note">'+escapeText(id)+' · '+escapeText(s)+'</div>').join('')).join('')
+ $('answers').innerHTML=Object.entries(await res.json()).map(([k,rows])=>'<h3>'+(names[k]||'Advisory scores · delivery support only')+'</h3>'+rows.map(([id,s])=>'<div class="note">'+escapeText(id)+' · '+escapeText(s)+'</div>').join('')).join('')
  }catch{$('answers').textContent='Unable to read this file. Check the text layer, page limit and dependencies.'}
 }
 $('lab').insertAdjacentHTML('beforeend','<section class="panel"><h2>Gemini 3.1 Flash-Lite</h2>'+(cloud?
@@ -51,3 +51,4 @@ if(cloud){
  ${entries.filter(([,r])=>!r.exact).map(([id,r])=>`<div class="note"><button data-id="${id}">${id} · ${cases.find(c=>c.order===id).scenario}</button> &nbsp; Second pass ${r.critic_exact?'matched':'disagreed'} · held for review</div>`).join('')}`
  $('lab').querySelector('h1').after(panel)
 }
+

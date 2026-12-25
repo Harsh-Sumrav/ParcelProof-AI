@@ -51,12 +51,17 @@ def build(model=None):
     cp=ROOT/'comparison.json'
     comparison=json.loads(cp.read_text(encoding='utf8')) if cp.exists() else {}
     extra={}
+    from connections import leads
+    extra['paths']=leads(json.loads((ROOT/'relationships.json').read_text()),'C1',10)
+    for name,file in [('bank','bank_results'),('pair','pair_results'),('challenge','challenge'),('rrf','fusion')]:
+        extra[name]=json.loads((ROOT/(file+'.json')).read_text(encoding='utf8'))
     for key,file in [('retrieval','retrieval.json'),('gemini','gemini_results.json'),('ground','grounding.json')]:
         if (ROOT/file).exists():extra[key]=json.loads((ROOT/file).read_text(encoding='utf8'))
     data=json.dumps(dict(cases=examples,metrics=metrics,model=live,replay=replay,noise=noise,comparison=comparison,**extra),ensure_ascii=False).replace('<',r'\u003c')
     if (ROOT/'template.html').exists():
         html=(ROOT/'template.html').read_text(encoding='utf8').replace('/*DATA*/',data)
-        html=html.replace('</script></html>',(ROOT/'lab.js').read_text(encoding='utf8')+'\n</script></html>')
+        scripts='\n;\n'.join((ROOT/f).read_text(encoding='utf8') for f in ('lab.js','investigate.js','studio.js'))
+        html=html.replace('</script></html>',scripts+'\n</script></html>')
         (ROOT/'index.html').write_text(html,encoding='utf8')
     db.close()
 if __name__=='__main__':

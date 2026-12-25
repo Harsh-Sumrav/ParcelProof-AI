@@ -1,0 +1,7 @@
+[
+{"shop":"Atlas","case":"C1","payment":"T1","buyer":"U1","device":"D8","shipment":"P45","day":8},
+{"shop":"Atlas","case":"C2","payment":"T2","buyer":"U2","device":"D8","shipment":"P77","day":3},
+{"shop":"Atlas","case":"C3","payment":"T3","buyer":"U2","device":"D2","shipment":"P88","refund":"F6","day":7},
+{"shop":"Atlas","case":"C4","payment":"T4","buyer":"U1","device":"D8","day":14},
+{"shop":"Other","case":"C5","buyer":"U2","device":"D8","day":4}
+]

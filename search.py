@@ -28,6 +28,25 @@ def chunks(path):
         reader=PdfReader(path)
         if reader.is_encrypted or len(reader.pages)>40:raise ValueError('Use an unlocked PDF up to 40 pages')
         pages=[p.extract_text() or '' for p in reader.pages]
+        blank=[i for i,p in enumerate(pages) if not p.strip()]
+        if blank and len(blank)<=5:
+            try:
+                import pypdfium2 as pdfium
+                import numpy as np
+                from rapidocr_onnxruntime import RapidOCR
+            except ImportError:
+                raise ValueError('Install optional OCR requirements for scanned pages') from None
+            ocr=RapidOCR(intra_op_num_threads=3,inter_op_num_threads=1)
+            pdf=pdfium.PdfDocument(str(path))
+            try:
+                for i in blank:
+                    page=pdf[i]
+                    image=page.render(scale=min(2,1800/max(page.get_size()))).to_numpy().copy()
+                    lines,_=ocr(image)
+                    pages[i]=' '.join(line[1] for line in lines or [])
+                    page.close()
+            finally:pdf.close()
+        elif blank:raise ValueError('Limit scans to five image-only pages')
     elif path.suffix.lower() in ('.txt','.md'):pages=[path.read_text(encoding='utf8')]
     else:raise ValueError('Expected text, Markdown or PDF')
     rows=[]

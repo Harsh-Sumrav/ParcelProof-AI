@@ -5,7 +5,7 @@
     "unsafe": 296,
     "wrong_citations": 491,
     "n": 480,
-    "p95_ms": 0.3166,
+    "p95_ms": 0.0961,
     "failures": {
       "Split delivery": 30,
       "Conflicting scans": 30,
@@ -30,7 +30,7 @@
     "unsafe": 180,
     "wrong_citations": 480,
     "n": 480,
-    "p95_ms": 0.1249,
+    "p95_ms": 0.043,
     "failures": {
       "Split delivery": 30,
       "Conflicting scans": 30,
@@ -54,7 +54,7 @@
     "unsafe": 0,
     "wrong_citations": 30,
     "n": 480,
-    "p95_ms": 0.1293,
+    "p95_ms": 0.0515,
     "failures": {
       "Receipt corrected": 30
     }
@@ -65,7 +65,7 @@
     "unsafe": 0,
     "wrong_citations": 0,
     "n": 480,
-    "p95_ms": 0.1069,
+    "p95_ms": 0.03,
     "failures": {}
   }
 }

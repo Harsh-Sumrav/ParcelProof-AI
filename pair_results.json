@@ -1,0 +1,90 @@
+{
+  "train": 5400,
+  "test": 1800,
+  "groups": 600,
+  "distinct_test_phrases": 15,
+  "labels": [
+    "supports",
+    "contradicts",
+    "insufficient"
+  ],
+  "confusion": [
+    [
+      261,
+      53,
+      286
+    ],
+    [
+      173,
+      322,
+      105
+    ],
+    [
+      128,
+      49,
+      423
+    ]
+  ],
+  "accuracy": 0.5588888888888889,
+  "macro_f1": 0.5588114702444856,
+  "support_first": 0.61,
+  "mrr": 0.7922222222222223,
+  "loss": [
+    0.78695,
+    0.21928,
+    0.0843,
+    0.04727,
+    0.03014,
+    0.02101,
+    0.01583,
+    0.01265,
+    0.00963,
+    0.00775,
+    0.00694,
+    0.00601,
+    0.00482,
+    0.00427
+  ],
+  "errors": [
+    {
+      "note": "Receipt recorded for PK804755. Consignment sent back to origin.",
+      "gold": "contradicts",
+      "predicted": "supports"
+    },
+    {
+      "note": "Receipt recorded for PK804755. Waiting for recipient signature.",
+      "gold": "insufficient",
+      "predicted": "supports"
+    },
+    {
+      "note": "Status update on PK817790. Van left without handing over goods.",
+      "gold": "contradicts",
+      "predicted": "insufficient"
+    },
+    {
+      "note": "Status update on PK560957. Handoff to concierge confirmed.",
+      "gold": "supports",
+      "predicted": "insufficient"
+    },
+    {
+      "note": "Receipt recorded for PK898689. Van left without handing over goods.",
+      "gold": "contradicts",
+      "predicted": "supports"
+    },
+    {
+      "note": "Receipt recorded for PK898689. Awaiting clearance.",
+      "gold": "insufficient",
+      "predicted": "supports"
+    },
+    {
+      "note": "Receipt recorded for PK851555. Recipient turned the driver away.",
+      "gold": "contradicts",
+      "predicted": "supports"
+    },
+    {
+      "note": "Receipt recorded for PK851555. Sorting centre received container.",
+      "gold": "insufficient",
+      "predicted": "supports"
+    }
+  ]
+}
