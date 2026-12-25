@@ -1,0 +1,95 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "seconds": 2.37,
+      "tokens": 1764
+    },
+    {
+      "seconds": 1.13,
+      "tokens": 198
+    }
+  ],
+  "results": {
+    "PP-8421": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "missing"
+    },
+    "PP-8422": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "conflict"
+    },
+    "PP-8423": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "partial"
+    },
+    "PP-8424": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "supported"
+    },
+    "PP-8425": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "mismatch"
+    },
+    "PP-8426": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "exception"
+    },
+    "PP-8427": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "missing"
+    },
+    "PP-8428": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "supported"
+    },
+    "PP-8429": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "missing"
+    },
+    "PP-8430": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "exception"
+    },
+    "PP-8431": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "supported"
+    },
+    "PP-8432": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "review"
+    },
+    "PP-8433": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "supported"
+    },
+    "PP-8434": {
+      "exact": false,
+      "critic_exact": true,
+      "route": "review"
+    },
+    "PP-8435": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "missing"
+    },
+    "PP-8436": {
+      "exact": true,
+      "critic_exact": null,
+      "route": "review"
+    }
+  }
+}

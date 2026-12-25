@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ParcelProof • Investigation desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f7;font:14px/1.55 'Segoe UI',sans-serif;color:#192d42}header,nav,.row,.bar{display:flex;align-items:center;gap:14px}header{background:#10273d;color:white;padding:16px 4%;justify-content:space-between}header strong{font-size:21px;letter-spacing:-.7px}header strong:before{content:'◇';color:#64e7ce;font-size:25px;margin-right:9px}header span{color:#ace3dc}button,input,textarea,select{font:inherit;color:inherit;border:1px solid #d8e0e7;border-radius:8px;padding:9px 12px;background:white}button{cursor:pointer;font-weight:600}button:hover,button.on{background:#e3f6f2;color:#006755;border-color:#89c9bc}nav button{background:none;color:#c9d6e0;border-color:transparent}main{display:grid;grid-template-columns:276px minmax(0,1fr);gap:24px;max-width:1540px;padding:26px 4%;margin:auto}article,aside{min-width:0}.panel{background:white;border:1px solid #dde4ea;border-radius:14px;padding:21px;margin-bottom:16px}aside input,textarea,aside select{width:100%;margin-bottom:10px}aside button{display:block;width:100%;text-align:left;margin-bottom:7px;padding:12px}#queue{max-height:73vh;overflow:auto;padding-right:4px}small,.muted{color:#617488;font-weight:400}small{font-size:12px}h1,h2,h3,p{margin:0 0 10px}h1{font-size:28px;letter-spacing:-.8px}h2{font-size:17px}h3{font-size:14px}.row{justify-content:space-between;flex-wrap:wrap}b{font-weight:600}.pill{padding:4px 9px;background:#fff0d9;color:#8d4b08;border-radius:5px;font-size:12px;font-weight:600;display:inline-block}.ok{color:#006452;background:#dcf5ed}.cap{font-size:11px;text-transform:uppercase;letter-spacing:1.35px;font-weight:700;color:#577082}.bar{margin:17px 0;flex-wrap:wrap}.node{padding:11px 15px;border:1px solid #c6dedf;background:#f0faf9;border-radius:8px}.note{background:#f3f6fa;padding:14px;border-radius:9px;margin:12px 0}.event{border-top:1px solid #e6ebef;padding:12px 0;display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:start}.event:last-child{padding-bottom:0}.primary{background:#006b60;color:white}textarea{resize:vertical;min-height:80px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}summary{cursor:pointer;font-weight:600}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:12px 7px;border-bottom:1px solid #dfe8ed}.meter{height:6px;border-radius:5px;background:#e4edef;min-width:65px}.meter div{background:#098879;height:100%;border-radius:5px}#lab{max-width:1100px;padding:30px 4%;margin:auto}#lab .panel{overflow:auto}[hidden]{display:none!important}a{color:#006b60}button:focus-visible{outline:3px solid #e99036}
+@media(max-width:900px){main,.cols{grid-template-columns:1fr}#queue{max-height:185px}header{flex-wrap:wrap}.event{grid-template-columns:48px 1fr}.event .pill{grid-column:2}nav{gap:5px}.panel{padding:15px}h1{font-size:23px}}
+</style>
+<header><strong>ParcelProof</strong><nav><button id="desk" class="on">Investigations</button><button id="bench">Evaluation lab</button></nav><span>● &nbsp; Synthetic workspace</span></header>
+<main id="main"><aside><div class="row"><h2>Review queue</h2><small id="count"></small></div>
+<input id="q" placeholder="Search item, case or scenario" aria-label="Search cases"><select id="filter" aria-label="Evidence status"><option value="">All evidence states</option></select>
+<div id="queue"></div></aside><article id="detail"></article></main><div id="lab" hidden></div>
+<script>
+const data=/*DATA*/, $=id=>document.getElementById(id), cases=data.cases, runs=data.model.runs||{}
+const escapeText=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+let current=cases[0], notes={}
+try{notes=JSON.parse(localStorage.getItem('pp-review-v1')||'{}')}catch{}
+const pill=(s,good)=>'<span class="pill '+(good?'ok':'')+'">'+escapeText(s)+'</span>'
+const tag=c=>pill(c.status,c.status==='supported')
+for(let s of new Set(cases.map(c=>c.status)))$('filter').add(new Option(s,s))
+function list(){
+ let show=cases.filter(c=>(!$('filter').value||c.status===$('filter').value)&&[c.item,c.order,c.scenario].join(' ').toLowerCase().includes($('q').value.toLowerCase()))
+ $('count').textContent=show.length+' of '+cases.length
+ $('queue').innerHTML=show.map(c=>'<button class="'+(c.order===current.order?'on':'')+'" data-id="'+c.order+'"><div class="row"><small>'+c.order+'</small>'+tag(c)+'</div>'+c.scenario+'<br><small>'+c.item+(notes[c.order]?' • annotated':'')+'</small></button>').join('')||'No matching case'
+}
+function show(c){
+ current=c;list()
+ const run=c.live?c.prediction:runs[c.order]
+ $('detail').innerHTML=`<div class="row"><span class="cap">Atlas goods / ${c.order} / line ${c.line}</span><button id="export">Export case ↓</button></div>
+ <h1>${c.item} · ₹${c.amount.toLocaleString('en-IN')}</h1>
+ <section class="panel"><div class="row"><b>Item not received · ${c.qty} unit(s)</b>${tag(c)}</div>
+ <div class="note">“${c.claim}”</div><div class="cap">Suggested next step · human review required</div><b>${c.action}</b></section>
+ <section class="panel"><div class="row"><h2>Evidence path</h2><small>As of day ${c.cutoff} · destination ${c.zone}</small></div>
+ <div class="bar"><div class="node">${c.order}<br><small>Order</small></div>→<div class="node">${c.line} × ${c.qty}<br><small>Disputed line</small></div>→<div class="node">${c.links.map(x=>x.box+(x.active?'':' (retired)')).join('<br>')||'No parcel link'}<br><small>Manifest</small></div>→<div class="node">${c.refs.length} cited<br><small>Carrier records</small></div></div>
+ <div class="row"><h2>Event ledger</h2><label><input type="checkbox" id="only"> Cited only</label></div>
+ <div id="events"></div></section>
+ <div class="cols"><section class="panel"><h2>Local model audit</h2>${run?pill(run.verified?'Matches rules':'Held for review',run.verified)+'<p>Qwen 2.5 · 1.5B · recorded run</p>'+run.plan.join(' → ')+' → verify<br><small>'+run.tokens+' tokens · '+run.seconds+' s · '+(run.fallback?'fallback plan':'model plan')+'</small><pre>'+escapeText(JSON.stringify(run.raw,null,2))+'</pre>':'No recorded model call.'}<small>Rules control evidence eligibility. No dispute is decided automatically.</small></section>
+ <section class="panel"><h2>Analyst notes</h2><textarea id="notes" aria-label="Analyst notes" placeholder="Record follow-up questions. Use fictional data only."></textarea><button class="primary" id="save">Save locally</button> <small id="saved"></small></section></div>`
+ function ledger(){
+ $('events').innerHTML=c.events.filter(e=>!$('only').checked||c.refs.includes(e.id)).map(e=>`<div class="event"><small>Day ${e.day}</small><div><b>${escapeText(e.body)}</b><br><small>${e.box} · ${e.id} · ${e.source} · ${e.code} · ${e.zone}${e.replaces?' · replaces '+e.replaces:''}</small></div>${pill(c.refs.includes(e.id)?'Cited':e.reason||'Held',c.refs.includes(e.id))}</div>`).join('')||'No eligible citations.'
+ }
+ {
+ const local=location.host==='127.0.0.1:8765'
+ const controls=document.createElement('div')
+ controls.className='bar'
+ controls.innerHTML='<label>Evidence cutoff · day <input type="number" id="day" min="1" max="12" value="'+c.cutoff+'"></label><button id="replay">Replay investigation</button>'
+ controls.insertAdjacentHTML('beforeend','<small>'+(local?'Local server':'Offline replay · model snapshot at day 10')+'</small>')
+ $('detail').prepend(controls)
+ $('replay').onclick=async e=>{
+ let b=e.target;b.disabled=true;b.textContent='Running…'
+ try{
+ const i=cases.findIndex(x=>x.order===c.order)
+ if(!local){
+ const day=Number($('day').value)
+ if(!Number.isInteger(day)||day<1||day>12)throw Error()
+ show({...cases[i],...data.replay[i][day-1],cutoff:day,live:day!==10})
+ return
+ }
+ const res=await fetch('/replay?i='+i+'&day='+encodeURIComponent($('day').value))
+ if(!res.ok)throw Error()
+ const out=await res.json()
+ if(current===c)show({...out.case,scenario:c.scenario,live:true,prediction:out.run})
+ }catch{b.textContent='Retry · use days 1–12';b.disabled=false}
+ }
+ }
+ ledger();$('only').onchange=ledger;$('notes').value=notes[c.order]||''
+ $('save').onclick=()=>{notes[c.order]=$('notes').value;try{localStorage.setItem('pp-review-v1',JSON.stringify(notes));$('saved').textContent='Saved in browser'}catch{$('saved').textContent='Session only'}list()}
+ $('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({synthetic:true,case:c,model:run,notes:$('notes').value},null,2)],{type:'application/json'}));a.download=c.order+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+}
+$('q').oninput=$('filter').onchange=list
+$('queue').onclick=e=>{let b=e.target.closest('button');if(b)show(cases.find(c=>c.order===b.dataset.id))}
+function tab(lab){$('main').hidden=lab;$('lab').hidden=!lab;$('desk').classList.toggle('on',!lab);$('bench').classList.toggle('on',lab)}
+$('desk').onclick=()=>tab(false);$('bench').onclick=()=>tab(true)
+let results=Object.values(runs),second=Object.values(data.comparison)
+$('lab').innerHTML=`<div class="cap">Offline benchmark / seed 81</div><h1>Does the receipt belong to this item?</h1>
+<section class="panel"><h2>Retrieval ablation</h2><p>480 synthetic disputes · 16 scenario families × 30 variants. Exact requires both the correct evidence state and the complete citation set.</p>
+<table><tr><th>Method</th><th>Exact</th><th>Status correct</th><th>False support</th><th>Wrong citations</th><th>P95 ms</th></tr>
+${Object.entries(data.metrics).map(([k,r],i)=>`<tr><td>${['BM25 top 2','Whole order','Line graph','Graph + corrections'][i]}</td><td>${r.exact}/480<div class="meter"><div style="width:${100*r.exact/r.n}%"></div></div></td><td>${r.status}</td><td>${r.unsafe}</td><td>${r.wrong_citations}</td><td>${r.p95_ms}</td></tr>`).join('')}</table>
+<p class="note">The complete graph uses the same scenario conventions as the generator. This is a regression suite, not a real-world accuracy estimate. Timings exclude model inference.</p>
+${Object.entries(data.metrics).map(([k,r])=>'<details><summary>'+k+' · exact failures by scenario</summary><pre>'+JSON.stringify(r.failures,null,2)+'</pre></details>').join('')}</section>
+<section class="panel"><h2>What if the records are wrong?</h2>
+<p>Each row replays all 480 cases against the original labels. The collision test links the accessory parcel to a second line. The guard routes shared parcels to human review.</p>
+<table><tr><th>Perturbation</th><th>Exact</th><th>False support</th><th>Missed support</th></tr>
+${Object.values(data.noise).map((r,i)=>`<tr><td>${['Clean records','Spoofed buyer flag','No manifest','Collision · no guard','Collision · guarded','Deleted correction'][i]}</td><td>${r.exact}</td><td>${r.false_support}</td><td>${r.missed_support}</td></tr>`).join('')}</table>
+<p class="note">A shared parcel can be legitimate. Withholding support reduces false claims but also increases manual review. Missing corrections remain undetectable without another data source.</p></section>
+<section class="panel"><h2>Local Qwen · workflow comparison</h2>
+<table><tr><th>Workflow</th><th>Exact matches</th><th>Total tokens</th><th>Mean time</th></tr>
+${[results,second].map((a,i)=>`<tr><td>${i?'Examples + aliases':'Planner + JSON reader'}</td><td>${a.filter(x=>x.verified).length} / ${a.length}</td><td>${a.reduce((s,x)=>s+x.tokens,0)}</td><td>${(a.reduce((s,x)=>s+x.seconds,0)/(a.length||1)).toFixed(2)} s</td></tr>`).join('')}</table>
+<p class="note">The second workflow uses fixed lookups, shorter IDs, normalized events and worked examples. It was designed after inspecting these scenarios. This is a development comparison, not a held-out score. Timing includes prefix reuse.</p>
+<details><summary>Inspect second workflow predictions</summary><pre>${escapeText(JSON.stringify(data.comparison,null,2))}</pre></details></section>
+<section class="panel"><h2>Original reader · ${results.filter(r=>r.verified).length} / ${results.length} matched</h2>
+<p>One recorded query pair per example. The reader sees filtered scans. Disagreements go to review. No cloud inference charges.</p>
+${cases.filter(c=>runs[c.order]).map(c=>'<div class="row" style="padding:6px"><button data-id="'+c.order+'">'+c.scenario+'</button>'+pill(runs[c.order].verified?'Matched':'Review',runs[c.order].verified)+'</div>').join('')}</section>`
+$('lab').onclick=e=>{if(e.target.dataset.id){show(cases.find(c=>c.order===e.target.dataset.id));tab(false);window.scrollTo(0,0)}}
+show(current)
+</script></html>
