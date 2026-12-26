@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "bm25": {
+      "top1": 9,
+      "top3": 12,
+      "mrr": 0.561
+    },
+    "dense": {
+      "top1": 19,
+      "top3": 20,
+      "mrr": 0.967
+    },
+    "fusion": {
+      "top1": 12,
+      "top3": 17,
+      "mrr": 0.745
+    }
+  },
+  "rows": [
+    {
+      "query": "My locker code arrived but I never picked anything up",
+      "gold": "Locker access",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "Did the parcel ever leave the collection machine?",
+      "gold": "Pickup completed",
+      "ranks": {
+        "bm25": 3,
+        "dense": 1,
+        "fusion": 2
+      }
+    },
+    {
+      "query": "The doorman signed on my behalf",
+      "gold": "Recipient handoff",
+      "ranks": {
+        "bm25": 2,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "GPS pin is nowhere near my home",
+      "gold": "Destination exception",
+      "ranks": {
+        "bm25": 7,
+        "dense": 1,
+        "fusion": 2
+      }
+    },
+    {
+      "query": "Driver accidentally marked complete then reversed it",
+      "gold": "Scan withdrawn",
+      "ranks": {
+        "bm25": 7,
+        "dense": 1,
+        "fusion": 2
+      }
+    },
+    {
+      "query": "Only the charger came. Where is my laptop?",
+      "gold": "Fulfilment split",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "Which tracking ID belongs to the resend?",
+      "gold": "Replacement mapping",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "Box arrived ripped open",
+      "gold": "Package condition",
+      "ranks": {
+        "bm25": 10,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "I generated a shipping sticker but did the shop get my refund shipment?",
+      "gold": "Return transport",
+      "ranks": {
+        "bm25": 13,
+        "dense": 1,
+        "fusion": 5
+      }
+    },
+    {
+      "query": "Picture of a doorstep with no apartment identifier",
+      "gold": "Delivery photo",
+      "ranks": {
+        "bm25": 7,
+        "dense": 1,
+        "fusion": 3
+      }
+    },
+    {
+      "query": "Could the carton have been empty given its mass?",
+      "gold": "Weight anomaly",
+      "ranks": {
+        "bm25": 12,
+        "dense": 1,
+        "fusion": 6
+      }
+    },
+    {
+      "query": "Why is customs blocking the package?",
+      "gold": "Export hold",
+      "ranks": {
+        "bm25": 3,
+        "dense": 1,
+        "fusion": 2
+      }
+    },
+    {
+      "query": "Security gate kept the driver outside",
+      "gold": "Attempt failed",
+      "ranks": {
+        "bm25": 9,
+        "dense": 3,
+        "fusion": 5
+      }
+    },
+    {
+      "query": "Can we prove someone used the pickup PIN?",
+      "gold": "Pickup completed",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "The first consignment was replaced. Which waybill counts?",
+      "gold": "Replacement mapping",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "Compare expected kilograms to the recorded weight",
+      "gold": "Weight anomaly",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "Who at reception took possession of my order?",
+      "gold": "Recipient handoff",
+      "ranks": {
+        "bm25": 4,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "Which record shows the adapter and computer shipped separately?",
+      "gold": "Fulfilment split",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "A return label was created but nothing was handed over",
+      "gold": "Return transport",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    },
+    {
+      "query": "Missing tariff information on the invoice",
+      "gold": "Export hold",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "fusion": 1
+      }
+    }
+  ]
+}

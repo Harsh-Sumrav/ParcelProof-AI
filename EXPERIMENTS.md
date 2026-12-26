@@ -1,56 +1,74 @@
-# ParcelProof 2.0 | What changes the answer?
+# ParcelProof AI 3.0 experiment report
 
-## 1. Independent banking intent task
+## 1. Evidence policy and counterfactual requests
 
-The [BANKING77 corpus](https://github.com/PolyAI-LDN/task-specific-datasets/tree/master/banking_data) by Casanueva, Temčinas, Gerz, Henderson and Vulić accompanies [Efficient Intent Detection with Dual Sentence Encoders](https://arxiv.org/abs/2003.04807). The original data is [CC BY 4.0](https://github.com/PolyAI-LDN/task-specific-datasets/blob/master/LICENSE). This repository distributes learned head weights and aggregate results. The script fetches and verifies the original CSVs separately.
+The test oracle in `fixtures.py` assigns a finding and expected document IDs before shuffling the packet and injecting distractors. A seeded cross product covers 10 dispute families, 12 scenario templates and five variations, giving 600 packets. All are generated. They exercise a known policy and share the same fact vocabulary with the engine. They are neither independent customer cases nor a blind human assessment.
 
-The training script dropped 7 of 10,003 training records matching lowercased, whitespace-normalized test questions. It retained all 3,080 original test questions. No test labels entered optimization. One run, seed 81. No hyperparameter search or model selection on a validation set.
+A match requires **both** the correct finding and the exact set of decisive IDs. The system checks transaction, item uniqueness, source, verified flag and cutoff day. Corrections point to a strictly earlier record in the same verified scope. Missing or ambiguous links block a decision. Simultaneous opposing facts yield conflict. A verified flag is input in this simulation. The software does not establish authenticity.
 
-| Frozen MiniLM representation | Accuracy | Macro F1 | Top 3 |
-|---|---:|---:|---:|
-| Nearest centroid | 84.87% | 84.68% | 95.00% |
-| PyTorch MLP | 91.88% | 91.86% | 98.21% |
+| Context | Exact / 600 | Packets with extra IDs | Evidence recall | MRR |
+|---|---:|---:|---:|---:|
+| Use the entire packet | 0 | 600 | 1.000 | .499 |
+| Two nearest note vectors | 15 | 585 | .432 | .440 |
+| Scope and source only | 169 | 431 | 1.000 | .735 |
+| Add cutoff | 400 | 200 | 1.000 | .853 |
+| Add correction chains | 600 | 0 | 1.000 | 1.000 |
 
-The improvement was 7.18 percentage points of macro F1 on this split. Hidden width 192, dropout 0.2, batch size 128, AdamW learning rate 0.003 and 18 epochs. The most frequent MLP confusion included five pending transfers classified as transfers not received. This is a benchmark for routing banking questions. It has no direct shipping label. During a live test a missing monitor produced a bank-card prediction. An explicit shipping keyword check now bypasses the model for familiar parcel terms. The reported metric excludes this guard. Novel wording can still bypass it.
+The packet baseline is deliberately permissive. Each packet contains at least two distractors. Every approach uses the same structured fact interpretation after retrieval. Neither a text search nor the packet baseline sees the graph constraints. The cleanest comparison is cutoff versus correction chains, where a single mechanism changes. Four groups of 50 packets improve, covering replacement, withdrawal, second correction and invalid cross-reference correction.
 
-## 2. Evidence verification and ranking
+Recall averages the share of gold IDs retained per packet with a non-empty reference set. Mean reciprocal rank averages one divided by the rank of the first expected record, or zero if missing. The vector approach uses similarity order. The graph filters retain packet order. The last column primarily measures filtering in that setting.
 
-The joint encoder consumes a question and note separated by a special token. A separate MLP maps the frozen sentence representation through 64 hidden units to 3 logits. AdamW at 0.004 ran for 14 epochs with dropout 0.1 and batches of 96. Training used 1,800 groups of three notes. Evaluation used 600 new groups with different products, prefixes and 15 unseen phrases. The 1,800 test rows are highly correlated.
+The 3,000 rows in `audit.sqlite` can be queried with `analysis.sql`. For example, the following query returns the per-scenario difference.
 
-| Gold / predicted | Support | Contradiction | Insufficient |
-|---|---:|---:|---:|
-| Support | 261 | 53 | 286 |
-| Contradiction | 173 | 322 | 105 |
-| Insufficient | 128 | 49 | 423 |
+```sql
+SELECT a.scenario, sum(b.exact - a.exact) AS net_change
+FROM predictions a JOIN predictions b ON a.packet = b.packet
+WHERE a.method = 'Graph + cutoff' AND b.method = 'Graph + time'
+GROUP BY a.scenario ORDER BY net_change DESC;
+```
 
-The head ranked the supporting note first in 61% of three-way groups. MRR was 0.7922. Three-way macro F1 was 55.88%. The training loss fell to 0.0048. This is consistent with memorization. A return-to-origin note sometimes ranked as support. Consequently this model is an advisory diagnostic only. It is not a trained universal NLI model. Review raw examples in pair_results.json.
+For each unresolved case, the request planner clones the packet and tries increasing subset sizes. The allowed requests are a corrected item mapping and an authoritative record, with two possible substantive directions. Reconciliation can explicitly replace at most one opposing fact. The search stops at the first subset size permitting a single direction. In this constructed suite, 300 of 350 unresolved cases admit a one-request simulation and 50 need two. This is a conditional possibility under the specified assumptions. It estimates neither the probability of receiving a document nor how a real reviewer should rule.
 
-## 3. Graph ablation
+## 2. Reading claim–note pairs
 
-The separate Node simulator samples 1–4 parcel outcomes first, then writes noisy scans including foreign merchants, duplicates, return chains and future events. Every order has an unrelated accessory. Exact match requires status and every reference ID. Seed 90321, 600 simulated orders.
+`evidence.txt` contains 10 fixed claims with 12 authored notes for each of three relations. Each group uses six training notes, two validation notes and four test notes. Totals are 180, 60 and 120. Exact note overlap across splits is checked. Wording can remain similar, claim templates repeat, and there is no second annotator. A held-out example tests new note phrasing for a familiar claim.
 
-| Workflow | Status | Exact | False support / 511 non-supported |
-|---|---:|---:|---:|
-| Entire order | 296 | 0 | 31 |
-| Active line, no corrections | 474 | 292 | 0 |
-| Active line with corrections | 600 | 600 | 0 |
+The implementation decodes one pinned quantized MiniLM checkpoint, dequantizes weights and runs six transformer layers in NumPy. It uses English WordPiece, 64 tokens, single segment IDs and approximate GELU. This specialized reader does not implement the full ONNX runtime. Both heads begin from the same initialization. The adapter adds an update `hAB` at the last feed-forward projection before residual normalization. Matrices have dimensions 1536 × 4 and 4 × 384, totaling 7,680 adapter parameters. The separate 384 × 3 classifier and three biases add 1,155. The frozen baseline fits the classifier alone. The tests compare gradients to centered finite differences.
 
-The intentionally weak order baseline always cites extra records. The cleaner comparison adds only correction handling. This test assumes one unit per parcel, strictly increasing correction days, correct active manifests and complete event feeds. The full score reflects matching simulation rules. The Wilson intervals in challenge.json describe Monte Carlo variation conditional on that generator; they do not estimate real-world uncertainty. Timings cover local graph execution only.
+Training uses Adam, seed 11, 16 epochs and ten mini-batches per epoch. Head learning rate is 0.012 and adapter learning rate is 0.002. Checkpoint selection uses validation macro F1. Best epochs are 13 for the frozen head and 5 for the adapter. No test labels enter optimization.
 
-## 4. Method reproduction
+| Reader | Correct / 120 | Macro F1 | P50 / P95 / P99 ms | Prompt tokens |
+|---|---:|---:|---|---:|
+| Frozen MiniLM + trained head | 62 | .5061 | Separate batched training run | — |
+| MiniLM + rank-4 adapter | 64 | .5270 | Separate batched training run | — |
+| SmolLM2 135M | 40 | .1677 | 46.5 / 78.6 / 96.0 | 8,757 |
+| Qwen2.5 0.5B | 49 | .3494 | 114.6 / 191.4 / 215.2 | 8,341 |
+| Qwen2.5 1.5B | 48 | .3990 | 186.8 / 319.3 / 376.8 | 8,341 |
 
-We reimplemented Equation 1 from Cormack, Clarke and Büttcher, [Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods](https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf), SIGIR 2009. For each document sum 1/(k + rank) across rankings, with ranks starting at 1. The script uses BM25 and MiniLM ranks and breaks ties by document ID.
+The three GGUF models received the same zero-shot English prompt, a grammar restricted to A/B/C, greedy decoding and one output token per example. Each produced 120 output tokens. SmolLM2 selected A on 119 rows. The template and letter mapping can bias the results. This compares pipelines on the same inputs with unequal supervision. It does not rank the general capabilities of the base models.
 
-| Ranking | Intended record first / 20 | MRR |
-|---|---:|---:|
-| BM25 | 9 | 0.5621 |
-| Dense | 19 | 0.9667 |
-| RRF k=1 | 11 | 0.7583 |
-| RRF k=10 | 10 | 0.7042 |
-| RRF k=60 | 10 | 0.6892 |
+The paired accuracy difference is +1.67 percentage points. Resampling the same test indices for both models gives a 95% percentile interval from −5.83 to +9.17 points, using 2,500 draws with seed 307. It crosses zero and does not account for correlation within claim families. Multiple seeds and new human labels are needed. The adapter got 17 of 40 supporting examples correct. A high score is not a calibrated probability.
 
-The method did not outperform dense retrieval here. This is a transfer experiment on the project's 20 questions, not a reproduction of the paper's TREC scores. The original Document lab uses a different rank offset and tie policy.
+## 3. Tool routing and draft verification
 
-## Limits and next experiment
+A predetermined subset selects one of five variations and four scenario types per family, rotating the scenario indices across families. Both designs use the same 40 packets. These overlap the policy checks. Results describe stress testing on those fixtures.
 
-The banking task provides an external benchmark. The shipment experiments do not have independently adjudicated merchant records. The analyst notes, playbook and synthetic cases are fictional. Obtain separately annotated documents and split by merchant and time before claiming business impact. Compare wall time and unsupported decisions on identical examples with a common budget. No production cost savings are estimated.
+The language model picks a read-only billing, fulfillment or access lookup. The simulator knows the relevant source for each case type. On a miss, it tells the model to retry and removes that tool. A third attempt has only one possible choice. The controller never permits a payment. The verifier uses a separate set comparison over the same scope function. Shared bugs remain possible. Unit tests additionally compare submitted drafts to the fixture oracle.
+
+| Qwen2.5 0.5B draft context | Accepted | Unsupported ID or invalid slot | Input / output tokens | P50 / P95 / P99 ms |
+|---|---:|---:|---|---|
+| Raw packet | 3/40 | 32 | 9,598 / 115 | 1,275 / 2,834 / 3,094 |
+| Dense top two | 3/40 | 31 | 6,497 / 111 | 617 / 1,191 / 1,200 |
+| Graph filtered | 4/40 | 24 | 5,471 / 110 | 1,228 / 2,460 / 2,737 |
+
+The 0.5B model produces a compact status and up to two context indices. Invalid positions, invented citations, missing or repeated IDs and contradictory conclusions fail the check. The unsupported count includes a malformed zero index. It is not a general hallucination score. The router succeeded first on 20/40, using 68 lookups. This table excludes routing. The context order was fixed and timing can reflect prefix reuse.
+
+In the second design, Qwen2.5 1.5B sees normalized directions, link status and examples. Its only generation task after routing is selecting the finding. Software attaches the decisive IDs. The verifier passed 30/40 and withheld ten. First-tool accuracy was 20/40 with 72 total lookups. Combined model calls used 7,636 input and 112 output tokens, with P50/P95/P99 summed generation times of 2,327/2,694/4,395 ms per case. Both the task and model changed. Attribution to one design change would require a controlled follow-up. The deterministic policy remains the reference.
+
+All timing figures are one local CPU run using llama-cpp-python 0.3.2. They exclude loading weights and UI rendering. Tail estimates are noisy. Prompt token counts are logical token totals and can include reused context. No hosted inference calls incurred fees. Local compute, energy and elapsed time still have costs.
+
+## 4. Search and payment replay
+
+The search experiment reuses the 20 fictional questions in `search_cases.py`. One unrelated account is excluded before ranking the remaining 15 passages. Exactly one target is designated per query. BM25 ranks nine targets first, MiniLM 19 and reciprocal rank fusion 12. At rank three the counts are 12, 20 and 17. Dense retrieval is the displayed default based on this small comparison. Search relevance can be high even when the nearest note cannot establish a claim. Only record linkage determines scope.
+
+`ledger.js` separately models a fixed-price invoice in integer cents. It deduplicates by message and operation ID, checks linked credits and blocks inconsistent IDs, mismatched currencies and excessive credits. The 19 assertions in `test_ledger.cjs` are engineering checks. The replay assumes trusted inputs and does not implement a real processor, exchange rates, multi-invoice reconciliation or chargeback policy.

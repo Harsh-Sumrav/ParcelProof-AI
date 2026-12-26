@@ -1,0 +1,173 @@
+{
+  "metrics": [
+    {
+      "name": "Packet",
+      "exact": 0,
+      "n": 600,
+      "extra": 600,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "mrr": 0.499,
+      "recall": 1.0,
+      "steps": null,
+      "ms": [
+        0.0037,
+        0.0048,
+        0.0055
+      ]
+    },
+    {
+      "name": "Dense top 2",
+      "exact": 15,
+      "n": 600,
+      "extra": 585,
+      "ci": [
+        0.0133,
+        0.0383
+      ],
+      "mrr": 0.44,
+      "recall": 0.432,
+      "steps": null,
+      "ms": [
+        0.0094,
+        0.0124,
+        0.01432
+      ]
+    },
+    {
+      "name": "Graph only",
+      "exact": 169,
+      "n": 600,
+      "extra": 431,
+      "ci": [
+        0.245,
+        0.3167
+      ],
+      "mrr": 0.735,
+      "recall": 1.0,
+      "steps": null,
+      "ms": [
+        0.0056,
+        0.0076,
+        0.00921
+      ]
+    },
+    {
+      "name": "Graph + cutoff",
+      "exact": 400,
+      "n": 600,
+      "extra": 200,
+      "ci": [
+        0.63,
+        0.7033
+      ],
+      "mrr": 0.853,
+      "recall": 1.0,
+      "steps": null,
+      "ms": [
+        0.00555,
+        0.0074,
+        0.00941
+      ]
+    },
+    {
+      "name": "Graph + time",
+      "exact": 600,
+      "n": 600,
+      "extra": 0,
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "mrr": 1.0,
+      "recall": 1.0,
+      "steps": 3.58,
+      "ms": [
+        0.0159,
+        0.02692,
+        0.05641
+      ]
+    }
+  ],
+  "breakdown": [
+    [
+      "After cutoff",
+      0,
+      0,
+      50
+    ],
+    [
+      "Correction",
+      0,
+      0,
+      50
+    ],
+    [
+      "Off-path correction",
+      0,
+      0,
+      50
+    ],
+    [
+      "Second correction",
+      0,
+      0,
+      50
+    ],
+    [
+      "Withdrawal",
+      0,
+      0,
+      50
+    ],
+    [
+      "Two sources agree",
+      7,
+      12,
+      50
+    ],
+    [
+      "Open record",
+      0,
+      13,
+      50
+    ],
+    [
+      "Single finding",
+      0,
+      14,
+      50
+    ],
+    [
+      "Unverified note",
+      0,
+      14,
+      50
+    ],
+    [
+      "Opposing records",
+      8,
+      16,
+      50
+    ],
+    [
+      "No item link",
+      0,
+      50,
+      50
+    ],
+    [
+      "Shared reference",
+      0,
+      50,
+      50
+    ]
+  ],
+  "requests": [
+    300,
+    50
+  ],
+  "eligible": 350
+}

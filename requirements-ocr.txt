@@ -1,3 +1,0 @@
-pypdfium2
-rapidocr-onnxruntime==1.4.4
-opencv-python-headless

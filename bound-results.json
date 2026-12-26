@@ -1,0 +1,2033 @@
+{
+  "summary": {
+    "n": 40,
+    "accepted": 30,
+    "first": 20,
+    "calls": 72,
+    "tokens": 7636,
+    "output": 112,
+    "ms": [
+      2326.9,
+      2693.6,
+      4395.1
+    ]
+  },
+  "trials": [
+    {
+      "id": "PP-3001",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 958.5,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1181.4,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E74"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3016",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 653.1,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1182.6,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E24"
+            ]
+          },
+          "context": [
+            "E24"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E24"
+        ]
+      }
+    },
+    {
+      "id": "PP-3031",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 637.3,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1127.9,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3046",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 599.0,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1146.7,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E24"
+            ]
+          },
+          "context": [
+            "E24"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E24"
+        ]
+      }
+    },
+    {
+      "id": "PP-3071",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 637.7,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 305.9,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "D",
+          "ms": 1148.3,
+          "tokens": 93,
+          "generated": 1,
+          "proposal": {
+            "state": 3,
+            "cites": [
+              "E58",
+              "E62"
+            ]
+          },
+          "context": [
+            "E58",
+            "E62"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 3,
+        "cites": [
+          "E58",
+          "E62"
+        ]
+      }
+    },
+    {
+      "id": "PP-3086",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 638.7,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 330.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1120.9,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3101",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 613.5,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 286.1,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1123.7,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E43"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3116",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 640.3,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 309.2,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1249.1,
+          "tokens": 93,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E17",
+              "E71"
+            ]
+          },
+          "context": [
+            "E17",
+            "E71"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E17",
+          "E71"
+        ]
+      }
+    },
+    {
+      "id": "PP-3126",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 707.8,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1208.6,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E19"
+            ]
+          },
+          "context": [
+            "E19"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E19"
+        ]
+      }
+    },
+    {
+      "id": "PP-3141",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 670.1,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1238.1,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E59"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3156",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 704.2,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1208.3,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3171",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 696.3,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1232.5,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E74"
+            ]
+          },
+          "context": [
+            "E74"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E74"
+        ]
+      }
+    },
+    {
+      "id": "PP-3181",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 691.3,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 292.0,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 333.3,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1252.4,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E27"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3196",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 673.0,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 318.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 298.5,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1235.2,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E53"
+            ]
+          },
+          "context": [
+            "E53"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E53"
+        ]
+      }
+    },
+    {
+      "id": "PP-3211",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 674.4,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 295.1,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 277.4,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1253.9,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3226",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 715.8,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 314.5,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 276.9,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1232.4,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E13"
+            ]
+          },
+          "context": [
+            "E13"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E13"
+        ]
+      }
+    },
+    {
+      "id": "PP-3251",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 720.8,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 290.0,
+          "tokens": 62,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 280.9,
+          "tokens": 60,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1247.4,
+          "tokens": 93,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E64",
+              "E69"
+            ]
+          },
+          "context": [
+            "E69",
+            "E64"
+          ],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3266",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 699.7,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 287.2,
+          "tokens": 62,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 293.5,
+          "tokens": 60,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1221.2,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3281",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 721.4,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 279.6,
+          "tokens": 62,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 269.0,
+          "tokens": 60,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1196.3,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E96"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3296",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 714.1,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 292.2,
+          "tokens": 62,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 285.4,
+          "tokens": 60,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1284.9,
+          "tokens": 93,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E38",
+              "E48"
+            ]
+          },
+          "context": [
+            "E48",
+            "E38"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E38",
+          "E48"
+        ]
+      }
+    },
+    {
+      "id": "PP-3306",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 777.2,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 368.4,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 327.0,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 2313.0,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E48"
+            ]
+          },
+          "context": [
+            "E48"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E48"
+        ]
+      }
+    },
+    {
+      "id": "PP-3321",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 2075.8,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 778.2,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 410.9,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1519.8,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E40"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3336",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 705.0,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 314.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 305.6,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1213.5,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3351",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 635.7,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 320.0,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 302.7,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1377.7,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E29"
+            ]
+          },
+          "context": [
+            "E29"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E29"
+        ]
+      }
+    },
+    {
+      "id": "PP-3361",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 798.6,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1405.7,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E68"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3376",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 755.4,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1597.7,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E61"
+            ]
+          },
+          "context": [
+            "E61"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E61"
+        ]
+      }
+    },
+    {
+      "id": "PP-3391",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 868.6,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1583.2,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3406",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 988.6,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1417.5,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E85"
+            ]
+          },
+          "context": [
+            "E85"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E85"
+        ]
+      }
+    },
+    {
+      "id": "PP-3431",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 836.9,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1341.4,
+          "tokens": 93,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E61",
+              "E62"
+            ]
+          },
+          "context": [
+            "E62",
+            "E61"
+          ],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3446",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 767.3,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1589.0,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3461",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 826.1,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1309.8,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E68"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3476",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 764.4,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1357.6,
+          "tokens": 93,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": [
+              "E21",
+              "E87"
+            ]
+          },
+          "context": [
+            "E87",
+            "E21"
+          ],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3486",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 798.2,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1378.1,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E65"
+            ]
+          },
+          "context": [
+            "E65"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E65"
+        ]
+      }
+    },
+    {
+      "id": "PP-3501",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 740.8,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1488.1,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E35"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3516",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 827.9,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1476.8,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3531",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 761.4,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1401.4,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E91"
+            ]
+          },
+          "context": [
+            "E91"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E91"
+        ]
+      }
+    },
+    {
+      "id": "PP-3541",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 744.5,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 396.1,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1474.3,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E58"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3556",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 766.9,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 367.2,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1491.5,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E86"
+            ]
+          },
+          "context": [
+            "E86"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E86"
+        ]
+      }
+    },
+    {
+      "id": "PP-3571",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 721.1,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 337.6,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1290.4,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3586",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 738.1,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 353.9,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "A",
+          "ms": 1335.4,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 0,
+            "cites": [
+              "E10"
+            ]
+          },
+          "context": [
+            "E10"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 0,
+        "cites": [
+          "E10"
+        ]
+      }
+    }
+  ],
+  "demo": [
+    {
+      "id": "PP-3501",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 695.2,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1330.0,
+          "tokens": 93,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E12",
+              "E35"
+            ]
+          },
+          "context": [
+            "E35",
+            "E12"
+          ],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3562",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 694.0,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 314.0,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1329.0,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3623",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 765.3,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1281.0,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E80"
+            ]
+          },
+          "context": [
+            "E80"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E80"
+        ]
+      }
+    },
+    {
+      "id": "PP-3684",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 716.5,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 306.7,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 296.6,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1286.9,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null
+    },
+    {
+      "id": "PP-3745",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 715.5,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 297.1,
+          "tokens": 62,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 281.3,
+          "tokens": 60,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1277.0,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E47"
+            ]
+          },
+          "context": [
+            "E47"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E47"
+        ]
+      }
+    },
+    {
+      "id": "PP-3806",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 700.9,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 322.1,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 294.9,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1307.4,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3867",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 724.6,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1443.6,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E65"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3928",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 930.7,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C",
+          "ms": 1446.6,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 2,
+            "cites": []
+          },
+          "context": [
+            "E36"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 2,
+        "cites": []
+      }
+    },
+    {
+      "id": "PP-3989",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 887.5,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1320.3,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E64"
+            ]
+          },
+          "context": [
+            "E64"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E64"
+        ]
+      }
+    },
+    {
+      "id": "PP-4050",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 685.7,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 333.2,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "B",
+          "ms": 1323.8,
+          "tokens": 91,
+          "generated": 1,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E24"
+            ]
+          },
+          "context": [
+            "E24"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E24"
+        ]
+      }
+    }
+  ]
+}

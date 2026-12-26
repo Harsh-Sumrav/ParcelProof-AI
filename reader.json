@@ -1,0 +1,2140 @@
+{
+  "live": "adapter",
+  "runs": {
+    "frozen": {
+      "epoch": 13,
+      "dev": 0.5986,
+      "curve": [
+        [
+          1,
+          1.15715,
+          0.3711
+        ],
+        [
+          2,
+          0.95075,
+          0.5178
+        ],
+        [
+          3,
+          0.84359,
+          0.5252
+        ],
+        [
+          4,
+          0.77299,
+          0.4808
+        ],
+        [
+          5,
+          0.69431,
+          0.5685
+        ],
+        [
+          6,
+          0.64024,
+          0.5254
+        ],
+        [
+          7,
+          0.61359,
+          0.552
+        ],
+        [
+          8,
+          0.5829,
+          0.5311
+        ],
+        [
+          9,
+          0.55301,
+          0.4921
+        ],
+        [
+          10,
+          0.53876,
+          0.5796
+        ],
+        [
+          11,
+          0.50039,
+          0.5507
+        ],
+        [
+          12,
+          0.4964,
+          0.5564
+        ],
+        [
+          13,
+          0.45217,
+          0.5986
+        ],
+        [
+          14,
+          0.44794,
+          0.5494
+        ],
+        [
+          15,
+          0.42897,
+          0.5442
+        ],
+        [
+          16,
+          0.41367,
+          0.5929
+        ]
+      ],
+      "correct": 62,
+      "n": 120,
+      "macroF1": 0.5061,
+      "confusion": [
+        [
+          12,
+          23,
+          5
+        ],
+        [
+          6,
+          29,
+          5
+        ],
+        [
+          8,
+          11,
+          21
+        ]
+      ]
+    },
+    "adapter": {
+      "epoch": 5,
+      "dev": 0.6227,
+      "curve": [
+        [
+          1,
+          1.15629,
+          0.3711
+        ],
+        [
+          2,
+          0.94673,
+          0.5303
+        ],
+        [
+          3,
+          0.84154,
+          0.5137
+        ],
+        [
+          4,
+          0.77639,
+          0.465
+        ],
+        [
+          5,
+          0.69277,
+          0.6227
+        ],
+        [
+          6,
+          0.60355,
+          0.5113
+        ],
+        [
+          7,
+          0.54929,
+          0.5971
+        ],
+        [
+          8,
+          0.49044,
+          0.5819
+        ],
+        [
+          9,
+          0.42024,
+          0.5982
+        ],
+        [
+          10,
+          0.40229,
+          0.5986
+        ],
+        [
+          11,
+          0.36599,
+          0.5738
+        ],
+        [
+          12,
+          0.32458,
+          0.599
+        ],
+        [
+          13,
+          0.25263,
+          0.5841
+        ],
+        [
+          14,
+          0.23828,
+          0.5637
+        ],
+        [
+          15,
+          0.22707,
+          0.6193
+        ],
+        [
+          16,
+          0.18521,
+          0.587
+        ]
+      ],
+      "correct": 64,
+      "n": 120,
+      "macroF1": 0.527,
+      "confusion": [
+        [
+          17,
+          16,
+          7
+        ],
+        [
+          8,
+          29,
+          3
+        ],
+        [
+          8,
+          14,
+          18
+        ]
+      ]
+    }
+  },
+  "test": [
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Box went back to the warehouse",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.655577,
+        0.236389,
+        0.108034
+      ],
+      "adapter": [
+        0.518159,
+        0.353683,
+        0.128158
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Van left without handing over goods",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.136203,
+        0.620833,
+        0.242964
+      ],
+      "adapter": [
+        0.256654,
+        0.564837,
+        0.178509
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Carrier cannot locate the parcel",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.070357,
+        0.087905,
+        0.841739
+      ],
+      "adapter": [
+        0.181482,
+        0.165977,
+        0.652541
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Final attempt abandoned",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.090846,
+        0.137793,
+        0.771362
+      ],
+      "adapter": [
+        0.142009,
+        0.211158,
+        0.646833
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Consignee now has the goods",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.1762,
+        0.305616,
+        0.518184
+      ],
+      "adapter": [
+        0.239214,
+        0.407555,
+        0.353231
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Named buyer picked it up",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.645151,
+        0.243763,
+        0.111087
+      ],
+      "adapter": [
+        0.468645,
+        0.379658,
+        0.151697
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Signed handover at the door",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.166097,
+        0.721126,
+        0.112777
+      ],
+      "adapter": [
+        0.186442,
+        0.713148,
+        0.10041
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Pickup credentials redeemed at kiosk",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.017283,
+        0.245099,
+        0.737618
+      ],
+      "adapter": [
+        0.064552,
+        0.310059,
+        0.625389
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Package moved to sorting hub",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.102304,
+        0.151196,
+        0.7465
+      ],
+      "adapter": [
+        0.152893,
+        0.276503,
+        0.570603
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Postage paid",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.215085,
+        0.621905,
+        0.16301
+      ],
+      "adapter": [
+        0.261213,
+        0.572246,
+        0.166541
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Route assignment created",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.000562,
+        0.004519,
+        0.99492
+      ],
+      "adapter": [
+        0.010002,
+        0.041283,
+        0.948715
+      ]
+    },
+    {
+      "task": "missing",
+      "text": "I never received the ordered item. [SEP] Pickup code sent by SMS",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.003673,
+        0.039496,
+        0.95683
+      ],
+      "adapter": [
+        0.028139,
+        0.110955,
+        0.860906
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Receiving count one against expected two",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.129563,
+        0.53482,
+        0.335617
+      ],
+      "adapter": [
+        0.254758,
+        0.478466,
+        0.266776
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Missing second carton",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.721479,
+        0.009261,
+        0.26926
+      ],
+      "adapter": [
+        0.700498,
+        0.043476,
+        0.256026
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Half of the pair reached the buyer",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.397192,
+        0.564238,
+        0.03857
+      ],
+      "adapter": [
+        0.534896,
+        0.412208,
+        0.052896
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] One serial has no handover",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.11048,
+        0.328982,
+        0.560537
+      ],
+      "adapter": [
+        0.206455,
+        0.319513,
+        0.474032
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Two distinct serials acknowledged",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.032977,
+        0.928956,
+        0.038067
+      ],
+      "adapter": [
+        0.152938,
+        0.743044,
+        0.104018
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Consignee counted both pieces",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.261957,
+        0.519633,
+        0.218411
+      ],
+      "adapter": [
+        0.364611,
+        0.470429,
+        0.16496
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Quantity received matches quantity ordered",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.056129,
+        0.777737,
+        0.166134
+      ],
+      "adapter": [
+        0.185118,
+        0.606046,
+        0.208836
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Full two item consignment handed over",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.155743,
+        0.747249,
+        0.097008
+      ],
+      "adapter": [
+        0.331508,
+        0.566483,
+        0.102008
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Two serial numbers allocated",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.129827,
+        0.126989,
+        0.743184
+      ],
+      "adapter": [
+        0.238225,
+        0.191527,
+        0.570248
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Awaiting count at destination",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.088167,
+        0.076978,
+        0.834855
+      ],
+      "adapter": [
+        0.201042,
+        0.159899,
+        0.639059
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Freight weight not available",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.220711,
+        0.019433,
+        0.759856
+      ],
+      "adapter": [
+        0.423092,
+        0.092986,
+        0.483922
+      ]
+    },
+    {
+      "task": "partial",
+      "text": "Only one of two units arrived. [SEP] Invoice shows a pair",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.222156,
+        0.399034,
+        0.378811
+      ],
+      "adapter": [
+        0.34398,
+        0.365766,
+        0.290254
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Ledger contains a pair of final debits",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.139491,
+        0.68204,
+        0.178468
+      ],
+      "adapter": [
+        0.387938,
+        0.395414,
+        0.216648
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Two cleared entries share an invoice",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.093564,
+        0.840758,
+        0.065677
+      ],
+      "adapter": [
+        0.314528,
+        0.584983,
+        0.100489
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Same sale posted on consecutive days",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.37275,
+        0.192486,
+        0.434765
+      ],
+      "adapter": [
+        0.62424,
+        0.157165,
+        0.218595
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Both retries became final charges",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.358893,
+        0.587941,
+        0.053165
+      ],
+      "adapter": [
+        0.567295,
+        0.370745,
+        0.061961
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Extra authorization dropped off",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.179109,
+        0.328769,
+        0.492122
+      ],
+      "adapter": [
+        0.318376,
+        0.261224,
+        0.4204
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Retry never reached clearing",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.02042,
+        0.539027,
+        0.440553
+      ],
+      "adapter": [
+        0.098863,
+        0.39494,
+        0.506197
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] One final entry after reconciliation",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.077943,
+        0.869785,
+        0.052272
+      ],
+      "adapter": [
+        0.331689,
+        0.59345,
+        0.074862
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] The other record is a release",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.684156,
+        0.213005,
+        0.102839
+      ],
+      "adapter": [
+        0.664644,
+        0.209787,
+        0.125569
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Second amount still reserved",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.16763,
+        0.565719,
+        0.266651
+      ],
+      "adapter": [
+        0.37107,
+        0.385629,
+        0.243301
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Terminal issued two slips",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.454458,
+        0.242457,
+        0.303085
+      ],
+      "adapter": [
+        0.597806,
+        0.217812,
+        0.184382
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] Two callbacks received",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.733775,
+        0.12845,
+        0.137774
+      ],
+      "adapter": [
+        0.712463,
+        0.154465,
+        0.133072
+      ]
+    },
+    {
+      "task": "duplicate",
+      "text": "The same purchase was charged twice. [SEP] End of day file outstanding",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.284073,
+        0.244443,
+        0.471484
+      ],
+      "adapter": [
+        0.421029,
+        0.226009,
+        0.352962
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Credit bounced back to seller",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.511924,
+        0.465409,
+        0.022667
+      ],
+      "adapter": [
+        0.52604,
+        0.434667,
+        0.039292
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Bank declined the return transfer",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.498933,
+        0.496876,
+        0.004191
+      ],
+      "adapter": [
+        0.560168,
+        0.426226,
+        0.013606
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Refund remains in a queue",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.139102,
+        0.304572,
+        0.556327
+      ],
+      "adapter": [
+        0.270963,
+        0.327229,
+        0.401809
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] No matching inbound credit found",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.291446,
+        0.663298,
+        0.045256
+      ],
+      "adapter": [
+        0.364804,
+        0.583976,
+        0.05122
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Issuer booked a positive adjustment",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.17542,
+        0.516363,
+        0.308217
+      ],
+      "adapter": [
+        0.304027,
+        0.475683,
+        0.220289
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Original payment balance restored",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.05423,
+        0.903477,
+        0.042293
+      ],
+      "adapter": [
+        0.179051,
+        0.748956,
+        0.071993
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Return funds available to buyer",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.558855,
+        0.387992,
+        0.053154
+      ],
+      "adapter": [
+        0.618687,
+        0.319719,
+        0.061593
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Credit appears in final statement",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.281365,
+        0.703952,
+        0.014682
+      ],
+      "adapter": [
+        0.361574,
+        0.61623,
+        0.022196
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Receipt of goods acknowledged",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.028986,
+        0.945935,
+        0.025079
+      ],
+      "adapter": [
+        0.145974,
+        0.799863,
+        0.054164
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Customer asked for an update",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.104888,
+        0.12009,
+        0.775022
+      ],
+      "adapter": [
+        0.217195,
+        0.20769,
+        0.575115
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Ticket assigned to finance",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.446302,
+        0.229342,
+        0.324356
+      ],
+      "adapter": [
+        0.519565,
+        0.309186,
+        0.171249
+      ]
+    },
+    {
+      "task": "refund",
+      "text": "The promised refund is still missing. [SEP] Seller printed a credit note",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.344736,
+        0.563994,
+        0.091271
+      ],
+      "adapter": [
+        0.418397,
+        0.503248,
+        0.078355
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Cleared value larger than agreed sum",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.114902,
+        0.836405,
+        0.048693
+      ],
+      "adapter": [
+        0.234441,
+        0.693599,
+        0.071959
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Unapproved gratuity included in settlement",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.272263,
+        0.67758,
+        0.050156
+      ],
+      "adapter": [
+        0.338603,
+        0.608424,
+        0.052974
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Invoice lower than final debit",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.441884,
+        0.435891,
+        0.122224
+      ],
+      "adapter": [
+        0.419728,
+        0.459906,
+        0.120366
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Additional tax charged twice",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.606565,
+        0.214275,
+        0.179159
+      ],
+      "adapter": [
+        0.635722,
+        0.253468,
+        0.11081
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Authorized price equals booked amount",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.041527,
+        0.860889,
+        0.097584
+      ],
+      "adapter": [
+        0.133879,
+        0.739908,
+        0.126213
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Nothing added beyond the signed total",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.054473,
+        0.845227,
+        0.1003
+      ],
+      "adapter": [
+        0.149091,
+        0.727713,
+        0.123196
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] No variance on final reconciliation",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.090662,
+        0.891949,
+        0.017389
+      ],
+      "adapter": [
+        0.207924,
+        0.752755,
+        0.039321
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Both records show the same sum",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.569004,
+        0.41009,
+        0.020905
+      ],
+      "adapter": [
+        0.525362,
+        0.440946,
+        0.033692
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Price comparison incomplete",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.234985,
+        0.722398,
+        0.042618
+      ],
+      "adapter": [
+        0.341302,
+        0.578789,
+        0.079909
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Only estimated tax shown",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.203323,
+        0.395948,
+        0.400729
+      ],
+      "adapter": [
+        0.317802,
+        0.42431,
+        0.257888
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Awaiting currency conversion",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.285664,
+        0.31582,
+        0.398516
+      ],
+      "adapter": [
+        0.354266,
+        0.309308,
+        0.336426
+      ]
+    },
+    {
+      "task": "amount",
+      "text": "The final debit exceeds the agreed price. [SEP] Temporary hold includes deposit",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.049549,
+        0.909761,
+        0.04069
+      ],
+      "adapter": [
+        0.143616,
+        0.740887,
+        0.115497
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Issuer confirmed identity misuse",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.511684,
+        0.407694,
+        0.080622
+      ],
+      "adapter": [
+        0.415293,
+        0.490321,
+        0.094386
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Account holder ruled out by investigation",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.236525,
+        0.710773,
+        0.052702
+      ],
+      "adapter": [
+        0.320909,
+        0.618593,
+        0.060498
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Review found no permission to debit",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.699305,
+        0.088975,
+        0.21172
+      ],
+      "adapter": [
+        0.564624,
+        0.229213,
+        0.206163
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Signature was falsified",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.038488,
+        0.932998,
+        0.028514
+      ],
+      "adapter": [
+        0.098552,
+        0.850393,
+        0.051055
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Payer acknowledged making this purchase",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.113105,
+        0.856466,
+        0.030429
+      ],
+      "adapter": [
+        0.19852,
+        0.768688,
+        0.032791
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Independent callback confirmed permission",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.532828,
+        0.270652,
+        0.19652
+      ],
+      "adapter": [
+        0.393909,
+        0.379518,
+        0.226573
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Signed mandate matched the customer",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.032932,
+        0.940644,
+        0.026424
+      ],
+      "adapter": [
+        0.093542,
+        0.8587,
+        0.047757
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Buyer withdrew denial after recognizing merchant",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.295137,
+        0.650379,
+        0.054484
+      ],
+      "adapter": [
+        0.370332,
+        0.552907,
+        0.076762
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Session originated nearby",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.107286,
+        0.491612,
+        0.401103
+      ],
+      "adapter": [
+        0.151204,
+        0.467838,
+        0.380959
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Authentication challenge issued",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.106506,
+        0.769799,
+        0.123695
+      ],
+      "adapter": [
+        0.14149,
+        0.672665,
+        0.185845
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Familiar browser identified",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.075688,
+        0.14735,
+        0.776962
+      ],
+      "adapter": [
+        0.136387,
+        0.239084,
+        0.624529
+      ]
+    },
+    {
+      "task": "unauthorized",
+      "text": "I did not authorize this transaction. [SEP] Access investigation pending",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.050084,
+        0.064781,
+        0.885135
+      ],
+      "adapter": [
+        0.120132,
+        0.19144,
+        0.688427
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Collection followed confirmed opt out",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.281603,
+        0.58125,
+        0.137147
+      ],
+      "adapter": [
+        0.41132,
+        0.3815,
+        0.207179
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Service closed prior to this invoice",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.158778,
+        0.445834,
+        0.395387
+      ],
+      "adapter": [
+        0.268959,
+        0.357797,
+        0.373245
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Debit dated later than termination",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.308585,
+        0.6599,
+        0.031514
+      ],
+      "adapter": [
+        0.478519,
+        0.458152,
+        0.063329
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Renewal occurred after exit date",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.254158,
+        0.385412,
+        0.36043
+      ],
+      "adapter": [
+        0.333498,
+        0.321588,
+        0.344914
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Final collection preceded the opt out",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.157331,
+        0.538042,
+        0.304628
+      ],
+      "adapter": [
+        0.311655,
+        0.359136,
+        0.329209
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Nothing billed since membership ended",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.477355,
+        0.448796,
+        0.073849
+      ],
+      "adapter": [
+        0.520915,
+        0.387594,
+        0.091491
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Renewal predates effective exit",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.143705,
+        0.709586,
+        0.146709
+      ],
+      "adapter": [
+        0.330222,
+        0.473262,
+        0.196516
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] User cancelled after the invoice cleared",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.19074,
+        0.764125,
+        0.045134
+      ],
+      "adapter": [
+        0.345886,
+        0.568741,
+        0.085373
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Only a reminder exists",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.05769,
+        0.055121,
+        0.887189
+      ],
+      "adapter": [
+        0.153877,
+        0.10643,
+        0.739693
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Billing timezone unresolved",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.437601,
+        0.337898,
+        0.224501
+      ],
+      "adapter": [
+        0.366792,
+        0.236494,
+        0.396713
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Termination request under review",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.573401,
+        0.118524,
+        0.308076
+      ],
+      "adapter": [
+        0.581993,
+        0.216434,
+        0.201573
+      ]
+    },
+    {
+      "task": "subscription",
+      "text": "I was charged after cancelling my subscription. [SEP] Plan metadata updated",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.019798,
+        0.036157,
+        0.944046
+      ],
+      "adapter": [
+        0.090331,
+        0.102536,
+        0.807133
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Two depots report mutually exclusive outcomes",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.433795,
+        0.543694,
+        0.022511
+      ],
+      "adapter": [
+        0.486342,
+        0.483198,
+        0.03046
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Receipt coexists with active loss notice",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.454031,
+        0.451026,
+        0.094943
+      ],
+      "adapter": [
+        0.4583,
+        0.43205,
+        0.10965
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Open return and completed handoff overlap",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.167113,
+        0.688629,
+        0.144258
+      ],
+      "adapter": [
+        0.274628,
+        0.569486,
+        0.155886
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Simultaneous delivery and failure on file",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.846178,
+        0.097538,
+        0.056284
+      ],
+      "adapter": [
+        0.660408,
+        0.210168,
+        0.129423
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Prior outcome was superseded",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.292004,
+        0.657614,
+        0.050382
+      ],
+      "adapter": [
+        0.383511,
+        0.525742,
+        0.090746
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] The apparent discrepancy was closed",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.4126,
+        0.48111,
+        0.106291
+      ],
+      "adapter": [
+        0.45054,
+        0.419141,
+        0.130319
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Timeline is consistent after audit",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.133422,
+        0.34819,
+        0.518388
+      ],
+      "adapter": [
+        0.251596,
+        0.38592,
+        0.362485
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Second event formally retracts the first",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.338345,
+        0.45784,
+        0.203815
+      ],
+      "adapter": [
+        0.404798,
+        0.395277,
+        0.199925
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Depot feed has a gap",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.578453,
+        0.278013,
+        0.143534
+      ],
+      "adapter": [
+        0.480736,
+        0.368655,
+        0.150609
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Reconciliation report due tomorrow",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.292045,
+        0.299917,
+        0.408037
+      ],
+      "adapter": [
+        0.32916,
+        0.36968,
+        0.30116
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] Only order level tracking supplied",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.261762,
+        0.296817,
+        0.441421
+      ],
+      "adapter": [
+        0.298123,
+        0.362987,
+        0.338891
+      ]
+    },
+    {
+      "task": "conflict",
+      "text": "The carrier has incompatible reports for this parcel. [SEP] No comparison possible",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.414333,
+        0.523179,
+        0.062488
+      ],
+      "adapter": [
+        0.431778,
+        0.480887,
+        0.087335
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Handoff in a different district",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.3706,
+        0.468297,
+        0.161103
+      ],
+      "adapter": [
+        0.446472,
+        0.423975,
+        0.129553
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Driver left it across town",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.473521,
+        0.209944,
+        0.316535
+      ],
+      "adapter": [
+        0.479531,
+        0.284991,
+        0.235478
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Location differs from the specified unit",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.134043,
+        0.445652,
+        0.420305
+      ],
+      "adapter": [
+        0.199581,
+        0.393045,
+        0.407375
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Coordinates exclude the intended address",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.324589,
+        0.559693,
+        0.115719
+      ],
+      "adapter": [
+        0.365411,
+        0.492953,
+        0.141636
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Coordinates fall inside the authorized zone",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.045804,
+        0.797218,
+        0.156977
+      ],
+      "adapter": [
+        0.121668,
+        0.649714,
+        0.228618
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Location audit confirms intended premises",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.173209,
+        0.567712,
+        0.259079
+      ],
+      "adapter": [
+        0.34077,
+        0.477189,
+        0.182041
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Street and unit agree with order",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.196893,
+        0.525964,
+        0.277142
+      ],
+      "adapter": [
+        0.386147,
+        0.457309,
+        0.156544
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Handoff at the specified property",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.069616,
+        0.833062,
+        0.097322
+      ],
+      "adapter": [
+        0.148671,
+        0.68545,
+        0.165879
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Coordinates removed from attachment",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.129538,
+        0.779705,
+        0.090757
+      ],
+      "adapter": [
+        0.199551,
+        0.617651,
+        0.182798
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Proof photo shows a generic doorway",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.465349,
+        0.129881,
+        0.40477
+      ],
+      "adapter": [
+        0.505352,
+        0.295751,
+        0.198897
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Street field is blank",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.030013,
+        0.31123,
+        0.658758
+      ],
+      "adapter": [
+        0.138985,
+        0.393561,
+        0.467455
+      ]
+    },
+    {
+      "task": "wrongplace",
+      "text": "The order was sent to the wrong destination. [SEP] Mapping service timed out",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.028659,
+        0.015377,
+        0.955964
+      ],
+      "adapter": [
+        0.039928,
+        0.042296,
+        0.917776
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Receiving desk documented dents",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.377661,
+        0.430337,
+        0.192002
+      ],
+      "adapter": [
+        0.256102,
+        0.534321,
+        0.209577
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Product cracked at handover",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.313479,
+        0.580102,
+        0.10642
+      ],
+      "adapter": [
+        0.272266,
+        0.613708,
+        0.114025
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Moisture found during opening",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.361655,
+        0.39274,
+        0.245605
+      ],
+      "adapter": [
+        0.2508,
+        0.432558,
+        0.316643
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Wrapping ripped on arrival",
+      "label": 0,
+      "split": "test",
+      "frozen": [
+        0.909366,
+        0.023347,
+        0.067287
+      ],
+      "adapter": [
+        0.733867,
+        0.158518,
+        0.107615
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Buyer verified good condition on arrival",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.169313,
+        0.737417,
+        0.093271
+      ],
+      "adapter": [
+        0.192805,
+        0.684285,
+        0.122911
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Unpacking record shows no defects",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.274272,
+        0.706184,
+        0.019544
+      ],
+      "adapter": [
+        0.25888,
+        0.683759,
+        0.057361
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Carton and contents free of marks",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.152119,
+        0.255602,
+        0.592279
+      ],
+      "adapter": [
+        0.238918,
+        0.384641,
+        0.376441
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Condition signed off as satisfactory",
+      "label": 1,
+      "split": "test",
+      "frozen": [
+        0.093994,
+        0.845749,
+        0.060257
+      ],
+      "adapter": [
+        0.157914,
+        0.743805,
+        0.098281
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] No view of contents",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.064464,
+        0.145231,
+        0.790305
+      ],
+      "adapter": [
+        0.101217,
+        0.232057,
+        0.666727
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Inspection report requested",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.209259,
+        0.051412,
+        0.739328
+      ],
+      "adapter": [
+        0.212769,
+        0.247793,
+        0.539438
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Only a tracking number supplied",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.267435,
+        0.170826,
+        0.561738
+      ],
+      "adapter": [
+        0.232935,
+        0.28434,
+        0.482725
+      ]
+    },
+    {
+      "task": "damage",
+      "text": "The package arrived damaged. [SEP] Photograph too blurry to assess",
+      "label": 2,
+      "split": "test",
+      "frozen": [
+        0.500134,
+        0.097367,
+        0.402499
+      ],
+      "adapter": [
+        0.3836,
+        0.200154,
+        0.416246
+      ]
+    }
+  ],
+  "seconds": 11.33
+}

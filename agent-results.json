@@ -1,0 +1,3569 @@
+{
+  "summary": {
+    "Packet": {
+      "accepted": 3,
+      "unsupported": 32,
+      "tokens": 9598,
+      "output": 115,
+      "ms": [
+        1275.2,
+        2834.3,
+        3093.6
+      ]
+    },
+    "Dense": {
+      "accepted": 3,
+      "unsupported": 31,
+      "tokens": 6497,
+      "output": 111,
+      "ms": [
+        617.4,
+        1191.2,
+        1200.3
+      ]
+    },
+    "Graph": {
+      "accepted": 4,
+      "unsupported": 24,
+      "tokens": 5471,
+      "output": 110,
+      "ms": [
+        1228.2,
+        2459.8,
+        2737.3
+      ]
+    }
+  },
+  "n": 40,
+  "first": 20,
+  "calls": 68,
+  "trials": [
+    {
+      "id": "PP-3001",
+      "tools": [
+        {
+          "text": "C",
+          "ms": 1056.4,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 328.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 337.4,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 2385.9,
+          "tokens": 138,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E74"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 689.4,
+          "tokens": 161,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E74",
+            "E37"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 2309.1,
+          "tokens": 237,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E37",
+              "E74"
+            ]
+          },
+          "context": [
+            "E37",
+            "E74",
+            "E71",
+            "E55",
+            "E84"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3016",
+      "tools": [
+        {
+          "text": "C",
+          "ms": 827.1,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 326.1,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 355.2,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 2458.5,
+          "tokens": 142,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E24"
+          ],
+          "verdict": "Missing citation"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 1054.2,
+          "tokens": 160,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E57",
+            "E28"
+          ],
+          "verdict": "Missing citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 2478.5,
+          "tokens": 261,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E57",
+              "E24"
+            ]
+          },
+          "context": [
+            "E57",
+            "E24",
+            "E53",
+            "E98",
+            "E28",
+            "E97"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E24"
+      ]
+    },
+    {
+      "id": "PP-3031",
+      "tools": [
+        {
+          "text": "C",
+          "ms": 804.6,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 337.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 354.5,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 2009.9,
+          "tokens": 114,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Accepted"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 1088.2,
+          "tokens": 159,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E92",
+            "E69"
+          ],
+          "verdict": "Accepted"
+        },
+        "Packet": {
+          "text": "L0",
+          "ms": 1924.9,
+          "tokens": 208,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E27",
+            "E92",
+            "E20",
+            "E69"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 4,
+        "cites": []
+      },
+      "reference": []
+    },
+    {
+      "id": "PP-3046",
+      "tools": [
+        {
+          "text": "C",
+          "ms": 878.7,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 362.1,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 343.9,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 2458.9,
+          "tokens": 144,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E24"
+          ],
+          "verdict": "Missing citation"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 1205.1,
+          "tokens": 172,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E46",
+            "E24"
+          ],
+          "verdict": "Missing citation"
+        },
+        "Packet": {
+          "text": "C11",
+          "ms": 2969.9,
+          "tokens": 267,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E24",
+              "E24"
+            ]
+          },
+          "context": [
+            "E24",
+            "E46",
+            "E11",
+            "E71",
+            "E25",
+            "E19"
+          ],
+          "verdict": "Repeated citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E24"
+      ]
+    },
+    {
+      "id": "PP-3071",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 797.8,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 420.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 2112.5,
+          "tokens": 159,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E58",
+              "?0"
+            ]
+          },
+          "context": [
+            "E58",
+            "E62"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C02",
+          "ms": 573.8,
+          "tokens": 160,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E58",
+              "?0"
+            ]
+          },
+          "context": [
+            "E37",
+            "E58"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C04",
+          "ms": 899.1,
+          "tokens": 207,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E37",
+              "?0"
+            ]
+          },
+          "context": [
+            "E95",
+            "E58",
+            "E62",
+            "E37"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E58",
+        "E62"
+      ]
+    },
+    {
+      "id": "PP-3086",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 377.9,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 190.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 970.6,
+          "tokens": 112,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Accepted"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 523.0,
+          "tokens": 155,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E85",
+            "E54"
+          ],
+          "verdict": "Accepted"
+        },
+        "Packet": {
+          "text": "L0",
+          "ms": 1124.3,
+          "tokens": 249,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E58",
+            "E84",
+            "E54",
+            "E85",
+            "E97",
+            "E78"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 4,
+        "cites": []
+      },
+      "reference": []
+    },
+    {
+      "id": "PP-3101",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 445.8,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 208.7,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 1085.4,
+          "tokens": 140,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E43"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 535.2,
+          "tokens": 161,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E25",
+            "E43"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1074.6,
+          "tokens": 231,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E16",
+              "E20"
+            ]
+          },
+          "context": [
+            "E16",
+            "E20",
+            "E78",
+            "E43",
+            "E25"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3116",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 407.3,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 179.4,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C12",
+          "ms": 1222.2,
+          "tokens": 158,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E17",
+              "E71"
+            ]
+          },
+          "context": [
+            "E17",
+            "E71"
+          ],
+          "verdict": "Accepted"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 492.9,
+          "tokens": 159,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E53",
+              "?0"
+            ]
+          },
+          "context": [
+            "E53",
+            "E17"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C01",
+          "ms": 899.7,
+          "tokens": 203,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E97",
+              "?0"
+            ]
+          },
+          "context": [
+            "E97",
+            "E53",
+            "E17",
+            "E71"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E17",
+          "E71"
+        ]
+      },
+      "reference": [
+        "E17",
+        "E71"
+      ]
+    },
+    {
+      "id": "PP-3126",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 419.2,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C19",
+          "ms": 1457.9,
+          "tokens": 141,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E19",
+              "?9"
+            ]
+          },
+          "context": [
+            "E19"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 617.5,
+          "tokens": 164,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E87",
+              "?0"
+            ]
+          },
+          "context": [
+            "E87",
+            "E19"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C01",
+          "ms": 1268.5,
+          "tokens": 266,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E49",
+              "?0"
+            ]
+          },
+          "context": [
+            "E49",
+            "E87",
+            "E88",
+            "E90",
+            "E19",
+            "E10"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E19"
+      ]
+    },
+    {
+      "id": "PP-3141",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 431.6,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 1148.8,
+          "tokens": 138,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E59",
+              "?0"
+            ]
+          },
+          "context": [
+            "E59"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 374.5,
+          "tokens": 164,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E59",
+              "?0"
+            ]
+          },
+          "context": [
+            "E59",
+            "E34"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1157.7,
+          "tokens": 239,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E58",
+              "E75"
+            ]
+          },
+          "context": [
+            "E58",
+            "E75",
+            "E91",
+            "E34",
+            "E59"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3156",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 386.1,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 934.3,
+          "tokens": 118,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?1",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 617.4,
+          "tokens": 165,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E13",
+              "?0"
+            ]
+          },
+          "context": [
+            "E13",
+            "E77"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 917.9,
+          "tokens": 216,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E77",
+              "E13"
+            ]
+          },
+          "context": [
+            "E77",
+            "E13",
+            "E21",
+            "E83"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3171",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 425.1,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 1207.3,
+          "tokens": 143,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E74",
+              "?0"
+            ]
+          },
+          "context": [
+            "E74"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 561.8,
+          "tokens": 167,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E43",
+              "?0"
+            ]
+          },
+          "context": [
+            "E43",
+            "E59"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1610.1,
+          "tokens": 300,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E37",
+              "E43"
+            ]
+          },
+          "context": [
+            "E37",
+            "E43",
+            "E74",
+            "E11",
+            "E84",
+            "E59",
+            "E25"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E74"
+      ]
+    },
+    {
+      "id": "PP-3181",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 424.2,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L01",
+          "ms": 1186.7,
+          "tokens": 135,
+          "generated": 3,
+          "proposal": {
+            "state": 4,
+            "cites": [
+              "E27",
+              "?0"
+            ]
+          },
+          "context": [
+            "E27"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C08",
+          "ms": 555.3,
+          "tokens": 158,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?8",
+              "?0"
+            ]
+          },
+          "context": [
+            "E86",
+            "E14"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "L0",
+          "ms": 733.1,
+          "tokens": 180,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E27",
+            "E86",
+            "E14"
+          ],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3196",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 409.2,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 1213.5,
+          "tokens": 141,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E53"
+          ],
+          "verdict": "Missing citation"
+        },
+        "Dense": {
+          "text": "C05",
+          "ms": 512.9,
+          "tokens": 157,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?5",
+              "?0"
+            ]
+          },
+          "context": [
+            "E50",
+            "E89"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C05",
+          "ms": 799.1,
+          "tokens": 232,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E53",
+              "?0"
+            ]
+          },
+          "context": [
+            "E50",
+            "E89",
+            "E40",
+            "E82",
+            "E53"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E53"
+      ]
+    },
+    {
+      "id": "PP-3211",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 412.2,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 968.2,
+          "tokens": 112,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?1",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C09",
+          "ms": 577.4,
+          "tokens": 158,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?9",
+              "?0"
+            ]
+          },
+          "context": [
+            "E90",
+            "E27"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "L0",
+          "ms": 360.2,
+          "tokens": 180,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E90",
+            "E27",
+            "E24"
+          ],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3226",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 413.5,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L01",
+          "ms": 1135.3,
+          "tokens": 140,
+          "generated": 3,
+          "proposal": {
+            "state": 4,
+            "cites": [
+              "E13",
+              "?0"
+            ]
+          },
+          "context": [
+            "E13"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 415.2,
+          "tokens": 163,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E13",
+              "?0"
+            ]
+          },
+          "context": [
+            "E13",
+            "E45"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C01",
+          "ms": 1437.9,
+          "tokens": 286,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E33",
+              "?0"
+            ]
+          },
+          "context": [
+            "E33",
+            "E45",
+            "E28",
+            "E11",
+            "E89",
+            "E13",
+            "E78"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E13"
+      ]
+    },
+    {
+      "id": "PP-3251",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 384.9,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C12",
+          "ms": 1247.1,
+          "tokens": 160,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E69",
+              "E64"
+            ]
+          },
+          "context": [
+            "E69",
+            "E64"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 640.8,
+          "tokens": 160,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E43",
+              "E64"
+            ]
+          },
+          "context": [
+            "E43",
+            "E64"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1194.9,
+          "tokens": 228,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E69",
+              "E43"
+            ]
+          },
+          "context": [
+            "E69",
+            "E43",
+            "E57",
+            "E64",
+            "E62"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E64",
+        "E69"
+      ]
+    },
+    {
+      "id": "PP-3266",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 470.7,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 1102.6,
+          "tokens": 113,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?1",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C15",
+          "ms": 610.4,
+          "tokens": 158,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E52",
+              "?5"
+            ]
+          },
+          "context": [
+            "E52",
+            "E15"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C11",
+          "ms": 1465.2,
+          "tokens": 250,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E78",
+              "E78"
+            ]
+          },
+          "context": [
+            "E78",
+            "E39",
+            "E15",
+            "E52",
+            "E45",
+            "E94"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3281",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 439.3,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C15",
+          "ms": 1075.8,
+          "tokens": 141,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E96",
+              "?5"
+            ]
+          },
+          "context": [
+            "E96"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 663.3,
+          "tokens": 161,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E12",
+              "E81"
+            ]
+          },
+          "context": [
+            "E12",
+            "E81"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1391.1,
+          "tokens": 279,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E12",
+              "E72"
+            ]
+          },
+          "context": [
+            "E12",
+            "E72",
+            "E96",
+            "E80",
+            "E15",
+            "E81",
+            "E52"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3296",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 395.9,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C12",
+          "ms": 1275.4,
+          "tokens": 162,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E48",
+              "E38"
+            ]
+          },
+          "context": [
+            "E48",
+            "E38"
+          ],
+          "verdict": "Accepted"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 626.8,
+          "tokens": 160,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E36",
+              "E17"
+            ]
+          },
+          "context": [
+            "E36",
+            "E17"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1204.1,
+          "tokens": 208,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E38",
+              "E36"
+            ]
+          },
+          "context": [
+            "E38",
+            "E36",
+            "E17",
+            "E48"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": {
+        "state": 1,
+        "cites": [
+          "E48",
+          "E38"
+        ]
+      },
+      "reference": [
+        "E38",
+        "E48"
+      ]
+    },
+    {
+      "id": "PP-3306",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 816.4,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 368.3,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 353.9,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C04",
+          "ms": 2438.1,
+          "tokens": 139,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?4",
+              "?0"
+            ]
+          },
+          "context": [
+            "E48"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 1050.5,
+          "tokens": 164,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E70",
+            "E31"
+          ],
+          "verdict": "Missing citation"
+        },
+        "Packet": {
+          "text": "L0",
+          "ms": 1803.1,
+          "tokens": 212,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E33",
+            "E48",
+            "E31",
+            "E70"
+          ],
+          "verdict": "Missing citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E48"
+      ]
+    },
+    {
+      "id": "PP-3321",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 778.7,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 380.0,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 341.5,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 2435.4,
+          "tokens": 137,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E40"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 1168.5,
+          "tokens": 163,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E55",
+              "?0"
+            ]
+          },
+          "context": [
+            "E55",
+            "E63"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C01",
+          "ms": 2326.7,
+          "tokens": 282,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E55",
+              "?0"
+            ]
+          },
+          "context": [
+            "E55",
+            "E63",
+            "E23",
+            "E44",
+            "E89",
+            "E40",
+            "E75"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3336",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 458.0,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 174.1,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 173.2,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 873.0,
+          "tokens": 115,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 635.1,
+          "tokens": 163,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E55",
+            "E31"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 857.2,
+          "tokens": 237,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E55",
+              "E64"
+            ]
+          },
+          "context": [
+            "E55",
+            "E64",
+            "E31",
+            "E92",
+            "E73"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3351",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 413.0,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 179.5,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 167.7,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C02",
+          "ms": 1161.3,
+          "tokens": 140,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?2",
+              "?0"
+            ]
+          },
+          "context": [
+            "E29"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 555.9,
+          "tokens": 163,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E98",
+              "?0"
+            ]
+          },
+          "context": [
+            "E98",
+            "E85"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C01",
+          "ms": 1282.0,
+          "tokens": 266,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E29",
+              "?0"
+            ]
+          },
+          "context": [
+            "E29",
+            "E32",
+            "E72",
+            "E42",
+            "E98",
+            "E85"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E29"
+      ]
+    },
+    {
+      "id": "PP-3361",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 407.9,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C11",
+          "ms": 1147.4,
+          "tokens": 140,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E68",
+              "E68"
+            ]
+          },
+          "context": [
+            "E68"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 577.8,
+          "tokens": 168,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E33",
+              "E80"
+            ]
+          },
+          "context": [
+            "E33",
+            "E80"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C18",
+          "ms": 1210.5,
+          "tokens": 270,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E80",
+              "?8"
+            ]
+          },
+          "context": [
+            "E80",
+            "E25",
+            "E33",
+            "E18",
+            "E51",
+            "E68"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3376",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 468.7,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C14",
+          "ms": 1212.7,
+          "tokens": 146,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E61",
+              "?4"
+            ]
+          },
+          "context": [
+            "E61"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 569.5,
+          "tokens": 171,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E59",
+              "E95"
+            ]
+          },
+          "context": [
+            "E59",
+            "E95"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C14",
+          "ms": 1543.1,
+          "tokens": 300,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E50",
+              "E33"
+            ]
+          },
+          "context": [
+            "E50",
+            "E95",
+            "E59",
+            "E33",
+            "E61",
+            "E88",
+            "E14"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E61"
+      ]
+    },
+    {
+      "id": "PP-3391",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 411.5,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 973.3,
+          "tokens": 117,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?1",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 537.3,
+          "tokens": 165,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E97",
+              "E91"
+            ]
+          },
+          "context": [
+            "E97",
+            "E91"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C11",
+          "ms": 1171.0,
+          "tokens": 240,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E77",
+              "E77"
+            ]
+          },
+          "context": [
+            "E77",
+            "E45",
+            "E97",
+            "E91",
+            "E54"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3406",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 418.4,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C08",
+          "ms": 1234.2,
+          "tokens": 145,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?8",
+              "?0"
+            ]
+          },
+          "context": [
+            "E85"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 620.5,
+          "tokens": 170,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E81",
+              "E83"
+            ]
+          },
+          "context": [
+            "E81",
+            "E83"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C11",
+          "ms": 1684.5,
+          "tokens": 329,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E85",
+              "E85"
+            ]
+          },
+          "context": [
+            "E85",
+            "E95",
+            "E81",
+            "E48",
+            "E83",
+            "E61",
+            "E96",
+            "E39"
+          ],
+          "verdict": "Repeated citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E85"
+      ]
+    },
+    {
+      "id": "PP-3431",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 440.4,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 199.3,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C11",
+          "ms": 1364.1,
+          "tokens": 166,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E62",
+              "E62"
+            ]
+          },
+          "context": [
+            "E62",
+            "E61"
+          ],
+          "verdict": "Repeated citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 615.2,
+          "tokens": 164,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E82",
+              "E19"
+            ]
+          },
+          "context": [
+            "E82",
+            "E19"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 669.8,
+          "tokens": 213,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E82",
+              "E19"
+            ]
+          },
+          "context": [
+            "E82",
+            "E19",
+            "E62",
+            "E61"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E61",
+        "E62"
+      ]
+    },
+    {
+      "id": "PP-3446",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 397.3,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 176.0,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C03",
+          "ms": 951.8,
+          "tokens": 115,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?3",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C11",
+          "ms": 556.7,
+          "tokens": 162,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E68",
+              "E68"
+            ]
+          },
+          "context": [
+            "E68",
+            "E43"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 886.2,
+          "tokens": 210,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E56",
+              "E43"
+            ]
+          },
+          "context": [
+            "E56",
+            "E43",
+            "E68",
+            "E64"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3461",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 523.5,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 209.0,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C11",
+          "ms": 2101.5,
+          "tokens": 144,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E68",
+              "E68"
+            ]
+          },
+          "context": [
+            "E68"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 1137.9,
+          "tokens": 161,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E87",
+              "E79"
+            ]
+          },
+          "context": [
+            "E87",
+            "E79"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1577.5,
+          "tokens": 213,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E87",
+              "E68"
+            ]
+          },
+          "context": [
+            "E87",
+            "E68",
+            "E50",
+            "E79"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3476",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 839.5,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 390.9,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C12",
+          "ms": 2904.5,
+          "tokens": 162,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E87",
+              "E21"
+            ]
+          },
+          "context": [
+            "E87",
+            "E21"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Dense": {
+          "text": "C11",
+          "ms": 1191.1,
+          "tokens": 165,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E28",
+              "E28"
+            ]
+          },
+          "context": [
+            "E28",
+            "E87"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C11",
+          "ms": 2827.2,
+          "tokens": 264,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E21",
+              "E21"
+            ]
+          },
+          "context": [
+            "E21",
+            "E87",
+            "E28",
+            "E24",
+            "E68",
+            "E57"
+          ],
+          "verdict": "Repeated citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E21",
+        "E87"
+      ]
+    },
+    {
+      "id": "PP-3486",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 858.6,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 371.6,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 2453.7,
+          "tokens": 139,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E65",
+              "?0"
+            ]
+          },
+          "context": [
+            "E65"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C05",
+          "ms": 1112.0,
+          "tokens": 161,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?5",
+              "?0"
+            ]
+          },
+          "context": [
+            "E52",
+            "E22"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1522.6,
+          "tokens": 208,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E52",
+              "E84"
+            ]
+          },
+          "context": [
+            "E52",
+            "E84",
+            "E22",
+            "E65"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E65"
+      ]
+    },
+    {
+      "id": "PP-3501",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 835.6,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 368.6,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 2447.4,
+          "tokens": 138,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E35",
+              "?0"
+            ]
+          },
+          "context": [
+            "E35"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C08",
+          "ms": 1167.9,
+          "tokens": 165,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?8",
+              "?0"
+            ]
+          },
+          "context": [
+            "E83",
+            "E21"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 3172.7,
+          "tokens": 281,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E35",
+              "E53"
+            ]
+          },
+          "context": [
+            "E35",
+            "E53",
+            "E83",
+            "E23",
+            "E21",
+            "E12",
+            "E37"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3516",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 819.2,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 374.6,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 2120.6,
+          "tokens": 117,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?1",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C11",
+          "ms": 1192.8,
+          "tokens": 163,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E61",
+              "E61"
+            ]
+          },
+          "context": [
+            "E61",
+            "E13"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 2324.1,
+          "tokens": 257,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E61",
+              "E74"
+            ]
+          },
+          "context": [
+            "E61",
+            "E74",
+            "E13",
+            "E31",
+            "E40",
+            "E15"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3531",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 844.8,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 366.7,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 2475.9,
+          "tokens": 138,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E91",
+              "?0"
+            ]
+          },
+          "context": [
+            "E91"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C01",
+          "ms": 880.6,
+          "tokens": 166,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E91",
+              "?0"
+            ]
+          },
+          "context": [
+            "E91",
+            "E14"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C14",
+          "ms": 2345.6,
+          "tokens": 237,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E14",
+              "E59"
+            ]
+          },
+          "context": [
+            "E14",
+            "E91",
+            "E31",
+            "E59",
+            "E17"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E91"
+      ]
+    },
+    {
+      "id": "PP-3541",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 767.4,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 2332.1,
+          "tokens": 133,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E58"
+          ],
+          "verdict": "Wrong conclusion"
+        },
+        "Dense": {
+          "text": "C17",
+          "ms": 657.7,
+          "tokens": 157,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E17",
+              "?7"
+            ]
+          },
+          "context": [
+            "E17",
+            "E77"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 865.8,
+          "tokens": 203,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E77",
+              "E17"
+            ]
+          },
+          "context": [
+            "E77",
+            "E17",
+            "E59",
+            "E58"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3556",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 375.6,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 1252.2,
+          "tokens": 140,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E86",
+              "?0"
+            ]
+          },
+          "context": [
+            "E86"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "C08",
+          "ms": 397.0,
+          "tokens": 163,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?8",
+              "?0"
+            ]
+          },
+          "context": [
+            "E86",
+            "E46"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 768.7,
+          "tokens": 210,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E86",
+              "E80"
+            ]
+          },
+          "context": [
+            "E86",
+            "E80",
+            "E46",
+            "E67"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E86"
+      ]
+    },
+    {
+      "id": "PP-3571",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 453.9,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 927.0,
+          "tokens": 110,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?1",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        },
+        "Dense": {
+          "text": "L0",
+          "ms": 629.5,
+          "tokens": 155,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E56",
+            "E12"
+          ],
+          "verdict": "Accepted"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 691.3,
+          "tokens": 179,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E12",
+              "E56"
+            ]
+          },
+          "context": [
+            "E12",
+            "E56",
+            "E57"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3586",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 531.6,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C11",
+          "ms": 1172.2,
+          "tokens": 139,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E10",
+              "E10"
+            ]
+          },
+          "context": [
+            "E10"
+          ],
+          "verdict": "Repeated citation"
+        },
+        "Dense": {
+          "text": "C12",
+          "ms": 598.8,
+          "tokens": 166,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E43",
+              "E10"
+            ]
+          },
+          "context": [
+            "E43",
+            "E10"
+          ],
+          "verdict": "Unsupported citation"
+        },
+        "Packet": {
+          "text": "C12",
+          "ms": 1314.7,
+          "tokens": 260,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E69",
+              "E10"
+            ]
+          },
+          "context": [
+            "E69",
+            "E10",
+            "E43",
+            "E73",
+            "E37",
+            "E62"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E10"
+      ]
+    }
+  ],
+  "demo": [
+    {
+      "id": "PP-3501",
+      "tools": [
+        {
+          "text": "C",
+          "ms": 477.1,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": false
+        },
+        {
+          "text": "A",
+          "ms": 237.6,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 173.3,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 1371.9,
+          "tokens": 164,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [
+            "E35",
+            "E12"
+          ],
+          "verdict": "Missing citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E12",
+        "E35"
+      ]
+    },
+    {
+      "id": "PP-3562",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 434.5,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 217.5,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 913.0,
+          "tokens": 111,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Accepted"
+        }
+      },
+      "accepted": {
+        "state": 4,
+        "cites": []
+      },
+      "reference": []
+    },
+    {
+      "id": "PP-3623",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 481.7,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C08",
+          "ms": 1266.6,
+          "tokens": 145,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?8",
+              "?0"
+            ]
+          },
+          "context": [
+            "E80"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E80"
+      ]
+    },
+    {
+      "id": "PP-3684",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 435.8,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 1091.4,
+          "tokens": 113,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?1",
+              "?0"
+            ]
+          },
+          "context": [],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3745",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 457.2,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C04",
+          "ms": 1155.2,
+          "tokens": 142,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?4",
+              "?0"
+            ]
+          },
+          "context": [
+            "E47"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E47"
+      ]
+    },
+    {
+      "id": "PP-3806",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 466.1,
+          "tokens": 51,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 180.2,
+          "tokens": 61,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": false
+        },
+        {
+          "text": "C",
+          "ms": 164.7,
+          "tokens": 59,
+          "generated": 1,
+          "tool": "Access review",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "L0",
+          "ms": 897.8,
+          "tokens": 115,
+          "generated": 2,
+          "proposal": {
+            "state": 4,
+            "cites": []
+          },
+          "context": [],
+          "verdict": "Wrong conclusion"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3867",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 388.5,
+          "tokens": 52,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C11",
+          "ms": 1162.5,
+          "tokens": 139,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E65",
+              "E65"
+            ]
+          },
+          "context": [
+            "E65"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3928",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 426.6,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 213.0,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C11",
+          "ms": 1129.5,
+          "tokens": 142,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E36",
+              "E36"
+            ]
+          },
+          "context": [
+            "E36"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": []
+    },
+    {
+      "id": "PP-3989",
+      "tools": [
+        {
+          "text": "A",
+          "ms": 443.7,
+          "tokens": 53,
+          "generated": 1,
+          "tool": "Billing ledger",
+          "matched": false
+        },
+        {
+          "text": "B",
+          "ms": 189.6,
+          "tokens": 63,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C01",
+          "ms": 1134.1,
+          "tokens": 139,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "E64",
+              "?0"
+            ]
+          },
+          "context": [
+            "E64"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E64"
+      ]
+    },
+    {
+      "id": "PP-4050",
+      "tools": [
+        {
+          "text": "B",
+          "ms": 412.1,
+          "tokens": 49,
+          "generated": 1,
+          "tool": "Fulfillment log",
+          "matched": true
+        }
+      ],
+      "runs": {
+        "Graph": {
+          "text": "C24",
+          "ms": 1189.4,
+          "tokens": 136,
+          "generated": 3,
+          "proposal": {
+            "state": 1,
+            "cites": [
+              "?2",
+              "?4"
+            ]
+          },
+          "context": [
+            "E24"
+          ],
+          "verdict": "Unsupported citation"
+        }
+      },
+      "accepted": null,
+      "reference": [
+        "E24"
+      ]
+    }
+  ]
+}
